@@ -1,0 +1,51 @@
+<RCC>
+    <qresource prefix="/demand">
+        <file>Images/home.svg</file>
+        <file>Images/setting.svg</file>
+        <file>Images/close.svg</file>
+        <file>Images/minus.svg</file>
+        <file>Images/clear_time.svg</file>
+        <file>Images/Login.jpg</file>
+        <file>Images/MiNiWorld.jpg</file>
+        <file>Images/Login/Background.png</file>
+        <file>Images/Login/Editline.png</file>
+        <file>Images/Login/LoginBtn.png</file>
+        <file>Images/Login/LoginPanel.png</file>
+        <file>Images/Login/FZTingBian.ttf</file>
+        <file>Images/Login/HoverBtn.png</file>
+        <file>Images/Login/NormalBtn.png</file>
+        <file>Images/Login/PressBtn.png</file>
+        <file>Images/Login/BoxCheck.png</file>
+        <file>Images/Login/BoxUnCheck.png</file>
+        <file>Images/HZBg.png</file>
+        <file>Images/List.png</file>
+        <file>Images/GamePosters/MiNiWorld.png</file>
+        <file>Images/GamePosters/Tyrannosaurus.png</file>
+        <file>Images/0.png</file>
+        <file>Images/1.png</file>
+        <file>Images/2.png</file>
+        <file>Images/3.png</file>
+        <file>Images/4.png</file>
+        <file>Images/GameCenter.png</file>
+        <file>Images/Icon.png</file>
+        <file>Images/Setting.png</file>
+        <file>Images/Install.png</file>
+        <file>Images/Installed.png</file>
+        <file>Images/DeviceIcon.png</file>
+        <file>Images/ClearTimer.png</file>
+        <file>Images/close.png</file>
+        <file>Images/Login/Logo.png</file>
+        <file>Images/AccountPanel.png</file>
+        <file>Images/HoverBtn.png</file>
+        <file>Images/NormalBtn.png</file>
+        <file>Images/PressBtn.png</file>
+        <file>Images/min.png</file>
+        <file>Images/RemoveDevice.png</file>
+        <file>Images/Arrow_Left.png</file>
+        <file>Images/Arrow_Right.png</file>
+        <file>Images/Demand.ico</file>
+    </qresource>
+    <qresource prefix="/">
+        <file>StyleSheet/stylesheet.qss</file>
+    </qresource>
+</RCC>

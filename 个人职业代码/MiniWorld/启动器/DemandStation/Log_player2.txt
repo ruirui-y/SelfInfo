@@ -1,0 +1,1544 @@
+2025:10:13:10:23:59.035  [Debug]:  "发送消息ID:" 1005 "长度:" 51
+2025:10:13:10:23:59.037  [Debug]:  "收到消息ID:" 1006 "长度:" 216
+2025:10:13:10:23:59.037  [Debug]:  handle id is 1006 len is 216 data is "{\"error\":0,\"games\":[{\"max_players\":4,\"min_players\":1,\"name\":\"MiNiWorld\"},{\"max_players\":4,\"min_players\":1,\"name\":\"PVP\"}],\"max_vr_devices\":4,\"password\":\"123456\",\"username\":\"player2\",\"vr_devices\":[\"PA9410MGK3180067G\"]}"
+2025:10:13:10:23:59.037  [Debug]:  User data set:  "player2" "123456"
+2025:10:13:10:23:59.037  [Debug]:  "启动心跳定时器..."
+2025:10:13:10:23:59.037  [Debug]:  "数据小于一个消息头!!!"
+2025:10:13:10:23:59.042  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:23:59.042  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:23:59.043  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:23:59.044  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:23:59.044  [Warning]:  QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+2025:10:13:10:23:59.044  [Warning]:  QWidget::setLayout: Cannot set layout to 0
+2025:10:13:10:23:59.065  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:23:59.098  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:23:59.178  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:23:59.181  [Debug]:  QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+2025:10:13:10:23:59.181  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:23:59.225  [Debug]:  QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+2025:10:13:10:23:59.227  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:23:59.228  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:23:59.231  [Warning]:  Cannot open file ':/icons/download.svg', because: No such file or directory
+2025:10:13:10:23:59.231  [Warning]:  Cannot open file ':/icons/download.svg', because: No such file or directory
+2025:10:13:10:23:59.231  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.231  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.231  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.231  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.231  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.231  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.231  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.231  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.234  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.235  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.235  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.235  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.235  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.235  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.235  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.235  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.235  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.235  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.236  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.236  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.237  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:23:59.237  [Debug]:  DeviceCount: 1
+2025:10:13:10:23:59.237  [Debug]:  UpdateTitle:  "玩家数量 (1/4)"
+2025:10:13:10:23:59.237  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.237  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.242  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.242  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.242  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.242  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.243  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.243  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.243  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.243  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.243  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.243  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.244  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.244  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.244  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:23:59.246  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.246  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.247  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.247  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.247  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.247  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.247  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.247  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.247  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.247  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.248  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.248  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.250  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.250  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.250  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.251  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.251  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.251  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.251  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.251  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.251  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.251  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.252  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.252  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.253  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.253  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.253  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.254  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.254  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.254  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.254  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.254  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.254  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.254  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.255  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.255  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.257  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.257  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.258  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.258  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.258  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.258  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.258  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.258  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.258  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.258  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.259  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.259  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.260  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.260  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.261  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.261  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.261  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.261  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.261  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.261  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.261  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.261  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.262  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.262  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.265  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.265  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.265  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.265  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.265  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.265  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.265  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.265  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.265  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.265  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.267  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.267  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.268  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.268  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.268  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.268  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.268  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.268  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.268  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.268  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.268  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.268  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.270  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.270  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.380  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.380  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.381  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.381  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.381  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.381  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.381  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.381  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.381  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.381  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.401  [Debug]:  GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+2025:10:13:10:23:59.402  [Debug]:  GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+2025:10:13:10:23:59.420  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:23:59.420  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:04.051  [Debug]:  "发送消息ID:" 1019 "长度:" 23
+2025:10:13:10:24:04.387  [Debug]:  "收到消息ID:" 1007 "长度:" 0
+22025:10:13:10:24:04.387  [Debug]:  "收到消息ID:" 1006 "长度:" 216
+2025:10:13:10:24:04.387  [Debug]:  handle id is 1006 len i2025:10:13:10:24:04.388  [Debug]:  Error:  "The remote host closed the connection"
+2025:10:13:10:24:04.388  [Debug]:  "远程主机关闭连接!!!"
+2025:10:13:10:24:04.388  [Debug]:  "连接断开!!!"
+2025:10:13:10:24:04.392  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:04.392  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:04.393  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:04.393  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:04.393  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:04.393  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:04.393  [Debug]:2025:10:13:10:24:04.393  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:04.394  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:04.394  [Warning]:  QLayout: Attempting to a2025:10:13:10:24:04.395  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:04.395  [Debug]:  Unknown property letter-spacing
+202025:10:13:10:24:04.415  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:04.448  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:04.524  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:04.528  [Debug]:  QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+2025:10:13:10:24:04.528  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:04.570  [Debug]:  QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+2025:10:13:10:24:04.573  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:04.574  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:04.577  [Warning]:  Cannot open file ':/icons/download.svg', because: No such file or directory
+2025:10:13:10:24:04.577  [Warning]:  Cannot open file ':/icons/download.svg', because: No such file or directory
+2025:10:13:10:24:04.577  [Debug]:  Unknown property letter-spacing
+2025:10:2025:10:13:10:24:07.004  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.008  [Debug]:  "发送消息ID:" 1005 "长度:" 51
+2025:10:13:10:24:10.010  [Debug]:  "收到消息ID:" 1006 "长度:" 216
+2025:10:13:10:24:10.010  [Debug]:  handle id is 1006 len is 216 data is "{\"error\":0,\"games\":[{\"max_players\":4,\"min_players\":1,\"name\":\"MiNiWorld\"},{\"max_players\":4,\"min_players\":1,\"name\":\"PVP\"}],\"max_vr_devices\":4,\"password\":\"123456\",\"username\":\"player1\",\"vr_devices\":[\"PA9410MGK3190229G\"]}"
+2025:10:13:10:24:10.010  [Debug]:  User data set:  "player1" "123456"
+2025:10:13:10:24:10.010  [Debug]:  "启动心跳定时器..."
+2025:10:13:10:24:10.010  [Debug]:  "数据小于一个消息头!!!"
+2025:10:13:10:24:10.017  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.017  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.018  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.018  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.018  [Warning]:  QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+2025:10:13:10:24:10.018  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.019  [Warning]:  QWidget::setLayout: Cannot set layout to 0
+2025:10:13:10:24:10.040  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.071  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.146  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.150  [Debug]:  QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+2025:10:13:10:24:10.150  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.192  [Debug]:  QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+2025:10:13:10:24:10.195  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.195  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.197  [Warning]:  Cannot open file ':/icons/download.svg', because: No such file or directory
+2025:10:13:10:24:10.197  [Warning]:  Cannot open file ':/icons/download.svg', because: No such file or directory
+2025:10:13:10:24:10.197  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.197  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.197  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.197  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.197  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.197  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.197  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.197  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.199  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.199  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.200  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.200  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.200  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.200  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.200  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.200  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.200  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.200  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.201  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.201  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.201  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.201  [Debug]:  DeviceCount: 1
+2025:10:13:10:24:10.202  [Debug]:  UpdateTitle:  "玩家数量 (1/4)"
+2025:10:13:10:24:10.202  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.202  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.205  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.205  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.205  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.205  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.205  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.205  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.205  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.205  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.205  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.205  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.206  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.206  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.207  [Warning]:  libpng warning: iCCP: known incorrect sRGB profile
+2025:10:13:10:24:10.209  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.209  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.209  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.209  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.209  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.209  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.209  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.209  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.209  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.209  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.210  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.210  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.220  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.220  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.221  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.221  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.221  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.221  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.221  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.221  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.221  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.221  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.222  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.223  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.224  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.224  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.225  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.225  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.225  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.225  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.225  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.225  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.225  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.225  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.226  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.226  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.229  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.229  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.230  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.230  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.230  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.230  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.230  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.230  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.230  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.230  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.233  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.233  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.233  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.233  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.233  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.233  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.233  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.233  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.234  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.234  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.234  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.234  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.235  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.235  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.236  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.236  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.236  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:10.236  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:22025:10:13:10:24:14.391  [Debug]:  "发送消息ID:" 1019 "长度:" 23
+2025:10:13:10:24:19.389  [Debug]:  "发送消息ID:" 1019 "长度:" 23
+2025:10:13:10:24:24.389  [Debug]:  "发送消息ID:" 1019 "长度:" 23
+2025:10:13:10:24:29.395  [Debug]:  "发送消息ID:" 1019 "长度:" 23
+2025:10:13:10:24:31.063  [Debug]:  "发送用户下线请求..."
+2025:10:13:10:24:31.063  [Debug]:  "发送消息ID:" 1017 "长度:" 23
+2025:10:13:10:24:31.068  [Debug]:  Error:  "The remote host closed the connection"
+2025:10:13:10:24:31.068  [Debug]:  "远程主机关闭连接!!!"
+2025:10:13:10:24:31.068  [Debug]:  "连接断开!!!"
+2025:10:13:10:24:31.071  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.071  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.071  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.071  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.071  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.071  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.071  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.071  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.071  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.072  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.072  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.072  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.074  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.074  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.075  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.075  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.075  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.075  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.075  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.075  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.075  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.075  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.076  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.076  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:31.097  [Debug]:  "开始连接服务器..."
+2025:10:13:10:24:31.098  [Debug]:  "127.0.0.1"
+2025:10:13:10:24:31.100  [Debug]:  Switch to LoginWidget
+spacing
+2025:10:13:10:24:27.956  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:27.956  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:27.956  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:27.957  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:27.957  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:27.958  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:27.958  [Debug]:  Unknown property letter-spacing
+2025:10:13:10:24:27.984  [Debug]:  "开始连接服务器..."
+2025:10:13:10:24:27.986  [Debug]:  "127.0.0.1"
+2025:10:13:10:24:27.988  [Debug]:  Switch to LoginWidget
+[02:59:03.142 UTC] :0 : Debug: "发送消息ID:" 1005 "长度:" 51
+[02:59:03.145 UTC] :0 : Debug: "收到消息ID:" 1006 "长度:" 216
+[02:59:03.145 UTC] :0 : Debug: handle id is 1006 len is 216 data is "{\"error\":0,\"games\":[{\"max_players\":4,\"min_players\":1,\"name\":\"MiNiWorld\"},{\"max_players\":4,\"min_players\":1,\"name\":\"PVP\"}],\"max_vr_devices\":4,\"password\":\"123456\",\"username\":\"player2\",\"vr_devices\":[\"PA9410MGK3180067G\"]}"
+[02:59:03.145 UTC] :0 : Debug: User data set:  "player2" "123456"
+[02:59:03.145 UTC] :0 : Debug: "启动心跳定时器..."
+[02:59:03.145 UTC] :0 : Debug: "数据小于一个消息头!!!"
+[02:59:03.150 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:03.150 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:03.151 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:03.151 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:03.152 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[02:59:03.152 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[02:59:03.174 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:03.209 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:03.290 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:03.294 UTC] :0 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[02:59:03.294 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:03.338 UTC] :0 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[02:59:03.341 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:03.341 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:03.346 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[02:59:03.346 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[02:59:03.346 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.346 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.347 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.347 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.347 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.347 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.347 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.347 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.350 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.350 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.350 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.350 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.350 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.350 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.350 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.350 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.351 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.351 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.352 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.352 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.352 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:03.353 UTC] :0 : Debug: DeviceCount: 1
+[02:59:03.353 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/4)"
+[02:59:03.353 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.353 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.358 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.358 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.358 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.358 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.358 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.358 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.358 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.358 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.358 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.358 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.360 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.360 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.360 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:03.362 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.362 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.363 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.363 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.363 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.363 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.363 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.363 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.363 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.363 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.364 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.364 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.365 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.365 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.366 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.366 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.366 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.366 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.366 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.366 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.366 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.366 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.367 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.367 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.368 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.368 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.369 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.369 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.369 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.369 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.369 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.369 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.369 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.369 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.370 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.370 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.373 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.373 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.373 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.373 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.373 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.373 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.373 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.373 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.373 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.373 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.374 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.375 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.376 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.376 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.376 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.376 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.376 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.376 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.376 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.377 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.377 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.377 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.378 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.378 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.380 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.380 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.381 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.381 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.381 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.381 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.381 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.381 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.381 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.381 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.383 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.383 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.384 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.384 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.385 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.385 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.385 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.385 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.385 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.385 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.385 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.385 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.386 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.386 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.497 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.497 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.498 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.498 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.499 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.499 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.499 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.499 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.499 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.499 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.518 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[02:59:03.520 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[02:59:03.537 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:03.537 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:08.137 UTC] :0 : Debug: "发送消息ID:" 1019 "长度:" 23
+[02:59:08.569 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:10.451 UTC] :0 : Debug: "发送用户下线请求..."
+[02:59:10.451 UTC] :0 : Debug: "发送消息ID:" 1017 "长度:" 23
+[02:59:10.454 UTC] :0 : Debug: Error:  "The remote host closed the connection"
+[02:59:10.454 UTC] :0 : Debug: "远程主机关闭连接!!!"
+[02:59:10.454 UTC] :0 : Debug: "连接断开!!!"
+[02:59:10.468 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.468 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.469 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.469 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.469 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.469 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.469 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.469 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.469 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.469 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.470 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.470 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.472 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.472 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.473 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.473 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.473 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.473 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.473 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.473 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.473 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.473 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.475 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.475 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:10.495 UTC] :0 : Debug: "开始连接服务器..."
+[02:59:10.497 UTC] :0 : Debug: "127.0.0.1"
+[02:59:10.498 UTC] :0 : Debug: Switch to LoginWidget
+[02:59:10.520 UTC] :0 : Debug: "网络正常,可以登录"
+[02:59:13.216 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.701 UTC] :0 : Debug: "发送消息ID:" 1005 "长度:" 51
+[02:59:13.704 UTC] :0 : Debug: "收到消息ID:" 1006 "长度:" 216
+[02:59:13.704 UTC] :0 : Debug: handle id is 1006 len is 216 data is "{\"error\":0,\"games\":[{\"max_players\":4,\"min_players\":1,\"name\":\"MiNiWorld\"},{\"max_players\":4,\"min_players\":1,\"name\":\"PVP\"}],\"max_vr_devices\":4,\"password\":\"123456\",\"username\":\"player1\",\"vr_devices\":[\"PA9410MGK3190229G\"]}"
+[02:59:13.704 UTC] :0 : Debug: User data set:  "player1" "123456"
+[02:59:13.704 UTC] :0 : Debug: "启动心跳定时器..."
+[02:59:13.704 UTC] :0 : Debug: "数据小于一个消息头!!!"
+[02:59:13.710 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.710 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.711 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.711 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.711 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[02:59:13.711 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.712 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[02:59:13.733 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.764 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.840 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.844 UTC] :0 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[02:59:13.844 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.887 UTC] :0 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[02:59:13.890 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.890 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.892 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[02:59:13.892 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[02:59:13.892 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.892 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.892 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.892 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.892 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.892 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.892 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.892 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.894 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.895 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.895 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.895 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.895 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.895 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.895 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.895 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.895 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.895 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.896 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.896 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.897 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.897 UTC] :0 : Debug: DeviceCount: 1
+[02:59:13.897 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/4)"
+[02:59:13.897 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.897 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.900 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.900 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.901 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.901 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.901 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.901 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.901 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.901 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.901 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.901 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.902 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.902 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.902 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:13.904 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.904 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.905 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.905 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.905 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.905 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.905 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.905 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.905 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.905 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.906 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.906 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.917 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.917 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.918 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.918 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.918 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.918 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.918 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.918 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.918 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.918 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.920 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.920 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.921 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.921 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.922 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.922 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.922 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.922 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.922 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.922 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.922 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.922 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.923 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.924 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.927 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.927 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.928 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.928 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.928 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.928 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.928 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.928 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.928 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.928 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.931 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.931 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.932 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.932 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.932 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.932 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.932 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.932 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.932 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.932 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.933 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.933 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.935 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.935 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.936 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.936 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.936 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.936 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.936 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.936 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.936 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.936 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.938 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.938 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.953 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[02:59:13.957 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[02:59:13.970 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:13.971 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:16.687 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[02:59:18.701 UTC] :0 : Debug: "发送消息ID:" 1019 "长度:" 23
+[02:59:23.706 UTC] :0 : Debug: "发送消息ID:" 1019 "长度:" 23
+[02:59:28.718 UTC] :0 : Debug: "发送消息ID:" 1019 "长度:" 23
+[02:59:33.713 UTC] :0 : Debug: "发送消息ID:" 1019 "长度:" 23
+[02:59:38.716 UTC] :0 : Debug: "发送消息ID:" 1019 "长度:" 23
+[02:59:43.725 UTC] :0 : Debug: "发送消息ID:" 1019 "长度:" 23
+[02:59:48.726 UTC] :0 : Debug: "发送消息ID:" 1019 "长度:" 23
+[02:59:53.728 UTC] :0 : Debug: "发送消息ID:" 1019 "长度:" 23
+[02:59:58.723 UTC] :0 : Debug: "发送消息ID:" 1019 "长度:" 23
+[02:59:59.048 UTC] :0 : Debug: "发送用户下线请求..."
+[02:59:59.048 UTC] :0 : Debug: "发送消息ID:" 1017 "长度:" 23
+[02:59:59.053 UTC] :0 : Debug: Error:  "The remote host closed the connection"
+[02:59:59.053 UTC] :0 : Debug: "远程主机关闭连接!!!"
+[02:59:59.053 UTC] :0 : Debug: "连接断开!!!"
+[02:59:59.057 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.057 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.057 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.058 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.058 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.058 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.058 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.058 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.059 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.059 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.059 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.059 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.062 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.062 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.062 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.062 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.062 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.062 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.062 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.062 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.063 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.063 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.064 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.064 UTC] :0 : Debug: Unknown property letter-spacing
+[02:59:59.091 UTC] :0 : Debug: "开始连接服务器..."
+[02:59:59.095 UTC] :0 : Debug: "127.0.0.1"
+[02:59:59.098 UTC] :0 : Debug: Switch to LoginWidget
+[07:47:57.820 UTC] TCPMgr.cpp:327 : Debug: "发送消息ID:" 1005 "长度:" 51
+[07:47:57.823 UTC] TCPMgr.cpp:93 : Debug: "收到消息ID:" 1006 "长度:" 216
+[07:47:57.823 UTC] TCPMgr.cpp:254 : Debug: handle id is 1006 len is 216 data is "{\"error\":0,\"games\":[{\"max_players\":4,\"min_players\":1,\"name\":\"MiNiWorld\"},{\"max_players\":4,\"min_players\":1,\"name\":\"PVP\"}],\"max_vr_devices\":4,\"password\":\"123456\",\"username\":\"player2\",\"vr_devices\":[\"PA9410MGK3180067G\"]}"
+[07:47:57.823 UTC] UserMgr.cpp:15 : Debug: User data set:  "player2" "123456"
+[07:47:57.823 UTC] TCPMgr.cpp:300 : Debug: "启动心跳定时器..."
+[07:47:57.823 UTC] TCPMgr.cpp:87 : Debug: "数据小于一个消息头!!!"
+[07:47:57.836 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:47:57.837 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:47:57.840 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:47:57.841 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:47:57.841 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[07:47:57.843 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[07:47:57.905 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:47:58.012 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:47:58.257 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:47:58.269 UTC] CarouselWidget.cpp:250 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[07:47:58.269 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:47:58.386 UTC] CarouselWidget.cpp:250 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[07:47:58.427 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:47:58.429 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:47:58.440 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[07:47:58.440 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[07:47:58.441 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.441 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.441 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.441 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.441 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.442 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.442 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.442 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.460 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.461 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.462 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.462 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.462 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.463 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.463 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.463 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.463 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.463 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.474 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.474 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.478 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:47:58.479 UTC] DeviceListWidget.cpp:315 : Debug: DeviceCount: 1
+[07:47:58.479 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/4)"
+[07:47:58.479 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.479 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.504 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.504 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.508 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.508 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.509 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.509 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.509 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.509 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.509 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.509 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.520 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.520 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.523 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:47:58.534 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.534 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.538 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.538 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.539 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.539 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.539 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.539 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.539 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.540 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.550 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.550 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.565 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.565 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.569 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.569 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.569 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.570 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.570 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.570 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.570 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.570 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.581 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.581 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.591 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.592 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.596 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.596 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.596 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.596 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.596 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.597 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.597 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.597 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.608 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.608 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.629 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.629 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.633 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.633 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.633 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.634 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.634 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.634 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.634 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.634 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.645 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.645 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.656 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.656 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.660 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.660 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.660 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.660 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.661 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.661 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.661 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.661 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.672 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.672 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.692 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.692 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.696 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.697 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.697 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.697 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.697 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.697 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.698 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.699 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.711 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.711 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.722 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.722 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.727 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.727 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.728 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.728 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.728 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.728 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.728 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.729 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.739 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.740 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.869 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.869 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.875 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.875 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.875 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.876 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.876 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.876 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.876 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.876 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.914 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[07:47:58.916 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[07:47:58.977 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:47:58.977 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:02.263 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:02.832 UTC] TCPMgr.cpp:327 : Debug: "发送消息ID:" 1019 "长度:" 23
+[07:48:04.511 UTC] TCPMgr.cpp:290 : Debug: "发送用户下线请求..."
+[07:48:04.511 UTC] TCPMgr.cpp:327 : Debug: "发送消息ID:" 1017 "长度:" 23
+[07:48:04.512 UTC] TCPMgr.cpp:112 : Debug: Error:  "The remote host closed the connection"
+[07:48:04.512 UTC] TCPMgr.cpp:120 : Debug: "远程主机关闭连接!!!"
+[07:48:04.512 UTC] TCPMgr.cpp:141 : Debug: "连接断开!!!"
+[07:48:04.620 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.621 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.625 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.625 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.625 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.626 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.626 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.626 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.626 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.626 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.633 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.633 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.644 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.645 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.649 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.649 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.649 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.649 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.649 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.650 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.650 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.650 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.660 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.661 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:04.695 UTC] TCPMgr.cpp:311 : Debug: "开始连接服务器..."
+[07:48:04.697 UTC] TCPMgr.cpp:313 : Debug: "127.0.0.1"
+[07:48:04.699 UTC] mainWindow.cpp:129 : Debug: Switch to LoginWidget
+[07:48:04.754 UTC] LoginWidget.cpp:333 : Debug: "网络正常,可以登录"
+[07:48:16.229 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:16.635 UTC] TCPMgr.cpp:327 : Debug: "发送消息ID:" 1005 "长度:" 51
+[07:48:16.637 UTC] TCPMgr.cpp:93 : Debug: "收到消息ID:" 1006 "长度:" 216
+[07:48:16.638 UTC] TCPMgr.cpp:254 : Debug: handle id is 1006 len is 216 data is "{\"error\":0,\"games\":[{\"max_players\":4,\"min_players\":1,\"name\":\"MiNiWorld\"},{\"max_players\":4,\"min_players\":1,\"name\":\"PVP\"}],\"max_vr_devices\":4,\"password\":\"123456\",\"username\":\"player2\",\"vr_devices\":[\"PA9410MGK3180067G\"]}"
+[07:48:16.638 UTC] UserMgr.cpp:15 : Debug: User data set:  "player2" "123456"
+[07:48:16.638 UTC] TCPMgr.cpp:300 : Debug: "启动心跳定时器..."
+[07:48:16.638 UTC] TCPMgr.cpp:87 : Debug: "数据小于一个消息头!!!"
+[07:48:16.663 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:16.664 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:16.667 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:16.668 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:16.668 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[07:48:16.669 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:16.671 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[07:48:16.736 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:16.847 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:17.095 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:17.108 UTC] CarouselWidget.cpp:250 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[07:48:17.108 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:17.227 UTC] CarouselWidget.cpp:250 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[07:48:17.269 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:17.271 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:17.280 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[07:48:17.281 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[07:48:17.281 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.282 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.282 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.282 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.282 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.282 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.283 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.283 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.301 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.301 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.303 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.303 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.303 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.303 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.303 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.303 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.304 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.304 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.314 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.314 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.318 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:17.319 UTC] DeviceListWidget.cpp:315 : Debug: DeviceCount: 1
+[07:48:17.319 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/4)"
+[07:48:17.319 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.319 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.342 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.342 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.348 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.348 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.348 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.348 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.348 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.348 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.348 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.348 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.359 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.359 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.361 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:48:17.373 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.373 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.377 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.377 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.378 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.378 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.378 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.378 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.378 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.378 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.389 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.389 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.412 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.412 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.417 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.417 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.417 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.417 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.417 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.418 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.418 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.418 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.428 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.429 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.439 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.440 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.444 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.444 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.445 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.445 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.445 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.445 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.445 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.445 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.456 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.456 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.477 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.478 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.483 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.483 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.485 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.485 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.485 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.485 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.485 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.485 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.509 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.509 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.513 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.515 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.515 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.515 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.515 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.515 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.516 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.516 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.523 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.523 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.534 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.534 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.539 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.539 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.539 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.539 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.539 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.540 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.540 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.540 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.551 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.551 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.591 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[07:48:17.596 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[07:48:17.650 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:17.651 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[07:48:21.639 UTC] TCPMgr.cpp:327 : Debug: "发送消息ID:" 1019 "长度:" 23
+[08:07:26.936 UTC] TCPMgr.cpp:327 : Debug: "发送消息ID:" 1005 "长度:" 51
+[08:07:26.938 UTC] TCPMgr.cpp:93 : Debug: "收到消息ID:" 1006 "长度:" 216
+[08:07:26.938 UTC] TCPMgr.cpp:254 : Debug: handle id is 1006 len is 216 data is "{\"error\":0,\"games\":[{\"max_players\":4,\"min_players\":1,\"name\":\"MiNiWorld\"},{\"max_players\":4,\"min_players\":1,\"name\":\"PVP\"}],\"max_vr_devices\":4,\"password\":\"123456\",\"username\":\"player2\",\"vr_devices\":[\"PA9410MGK3180067G\"]}"
+[08:07:26.938 UTC] UserMgr.cpp:15 : Debug: User data set:  "player2" "123456"
+[08:07:26.939 UTC] TCPMgr.cpp:300 : Debug: "启动心跳定时器..."
+[08:07:26.939 UTC] TCPMgr.cpp:87 : Debug: "数据小于一个消息头!!!"
+[08:07:26.950 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:07:26.951 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:07:26.954 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:07:26.955 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:07:26.956 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:07:26.957 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:07:27.019 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:07:27.126 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:07:27.369 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:07:27.382 UTC] CarouselWidget.cpp:250 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:07:27.382 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:07:27.498 UTC] CarouselWidget.cpp:250 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:07:27.539 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:07:27.541 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:07:27.552 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:07:27.552 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:07:27.553 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.553 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.554 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.554 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.554 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.554 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.554 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.554 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.572 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.573 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.574 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.574 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.574 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.575 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.575 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.575 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.575 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.575 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.585 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.586 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.589 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:07:27.590 UTC] DeviceListWidget.cpp:315 : Debug: DeviceCount: 1
+[08:07:27.590 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/4)"
+[08:07:27.590 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.591 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.616 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.616 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.620 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.620 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.621 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.621 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.621 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.621 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.621 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.622 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.632 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.632 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.634 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:07:27.646 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.646 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.650 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.650 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.650 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.650 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.651 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.651 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.651 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.651 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.661 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.662 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.676 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.677 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.681 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.681 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.681 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.681 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.681 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.681 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.682 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.682 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.692 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.692 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.704 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.704 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.708 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.708 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.709 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.709 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.709 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.709 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.709 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.710 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.720 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.720 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.740 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.740 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.744 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.744 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.744 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.745 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.745 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.745 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.745 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.745 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.756 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.756 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.765 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.766 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.769 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.770 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.770 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.770 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.770 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.770 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.772 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.772 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.782 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.782 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.801 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.801 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.805 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.805 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.805 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.806 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.806 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.806 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.806 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.806 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.817 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.817 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.828 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.828 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.832 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.832 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.833 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.833 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.833 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.833 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.833 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.833 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.844 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.844 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.979 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.980 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.985 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.986 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.986 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.986 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.986 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.986 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.987 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:27.987 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:28.022 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:07:28.025 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:07:28.086 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:07:28.086 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:06.471 UTC] TCPMgr.cpp:327 : Debug: "发送消息ID:" 1005 "长度:" 51
+[08:08:06.473 UTC] TCPMgr.cpp:93 : Debug: "收到消息ID:" 1006 "长度:" 216
+[08:08:06.473 UTC] TCPMgr.cpp:254 : Debug: handle id is 1006 len is 216 data is "{\"error\":0,\"games\":[{\"max_players\":4,\"min_players\":1,\"name\":\"MiNiWorld\"},{\"max_players\":4,\"min_players\":1,\"name\":\"PVP\"}],\"max_vr_devices\":4,\"password\":\"123456\",\"username\":\"player2\",\"vr_devices\":[\"PA9410MGK3180067G\"]}"
+[08:08:06.473 UTC] UserMgr.cpp:15 : Debug: User data set:  "player2" "123456"
+[08:08:06.474 UTC] TCPMgr.cpp:300 : Debug: "启动心跳定时器..."
+[08:08:06.474 UTC] TCPMgr.cpp:87 : Debug: "数据小于一个消息头!!!"
+[08:08:06.486 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:06.486 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:06.490 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:06.491 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:06.491 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:08:06.492 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:08:06.554 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:06.661 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:06.903 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:06.914 UTC] CarouselWidget.cpp:250 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:08:06.915 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:07.033 UTC] CarouselWidget.cpp:250 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:08:07.074 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:07.076 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:07.087 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:08:07.087 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:08:07.088 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.088 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.088 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.089 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.089 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.089 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.089 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.089 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.107 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.107 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.108 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.109 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.109 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.109 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.109 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.109 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.109 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.110 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.120 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.120 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.124 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:07.125 UTC] DeviceListWidget.cpp:315 : Debug: DeviceCount: 1
+[08:08:07.125 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/4)"
+[08:08:07.125 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.125 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.150 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.151 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.154 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.155 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.155 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.155 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.155 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.155 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.156 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.156 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.167 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.167 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.169 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:07.180 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.180 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.184 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.184 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.185 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.185 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.185 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.185 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.185 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.186 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.197 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.197 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.211 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.211 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.215 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.216 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.216 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.216 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.216 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.216 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.216 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.216 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.228 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.228 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.239 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.239 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.243 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.244 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.244 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.244 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.244 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.244 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.244 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.245 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.256 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.256 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.276 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.276 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.280 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.280 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.280 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.281 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.281 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.281 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.281 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.281 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.292 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.293 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.303 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.304 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.308 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.308 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.308 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.308 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.309 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.309 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.309 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.309 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.321 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.321 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.339 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.341 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.345 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.345 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.345 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.345 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.345 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.345 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.345 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.346 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.356 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.356 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.367 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.367 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.371 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.371 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.372 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.372 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.372 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.372 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.372 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.372 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.383 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.383 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.512 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.512 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.518 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.519 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.519 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.519 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.519 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.519 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.520 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.520 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.555 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:08:07.558 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:08:07.618 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:07.618 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.181 UTC] TCPMgr.cpp:327 : Debug: "发送消息ID:" 1005 "长度:" 51
+[08:08:16.183 UTC] TCPMgr.cpp:93 : Debug: "收到消息ID:" 1006 "长度:" 216
+[08:08:16.183 UTC] TCPMgr.cpp:254 : Debug: handle id is 1006 len is 216 data is "{\"error\":0,\"games\":[{\"max_players\":4,\"min_players\":1,\"name\":\"MiNiWorld\"},{\"max_players\":4,\"min_players\":1,\"name\":\"PVP\"}],\"max_vr_devices\":4,\"password\":\"123456\",\"username\":\"player2\",\"vr_devices\":[\"PA9410MGK3180067G\"]}"
+[08:08:16.183 UTC] UserMgr.cpp:15 : Debug: User data set:  "player2" "123456"
+[08:08:16.183 UTC] TCPMgr.cpp:300 : Debug: "启动心跳定时器..."
+[08:08:16.184 UTC] TCPMgr.cpp:87 : Debug: "数据小于一个消息头!!!"
+[08:08:16.197 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:16.197 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:16.201 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:16.202 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:16.202 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:08:16.204 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:08:16.266 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:16.377 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:16.626 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:16.638 UTC] CarouselWidget.cpp:250 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:08:16.638 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:16.757 UTC] CarouselWidget.cpp:250 : Debug: QSize(218, 84) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:08:16.798 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:16.800 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:16.811 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:08:16.811 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:08:16.812 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.812 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.812 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.812 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.813 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.813 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.813 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.813 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.831 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.831 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.832 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.833 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.833 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.833 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.833 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.833 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.834 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.834 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.844 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.844 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.848 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:16.849 UTC] DeviceListWidget.cpp:315 : Debug: DeviceCount: 1
+[08:08:16.849 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/4)"
+[08:08:16.849 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.849 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.875 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.875 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.879 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.880 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.880 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.880 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.880 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.880 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.881 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.881 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.891 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.891 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.893 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:08:16.905 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.906 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.910 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.910 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.910 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.910 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.910 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.911 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.911 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.911 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.921 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.921 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.935 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.935 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.940 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.941 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.941 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.941 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.941 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.941 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.941 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.942 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.952 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.952 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.962 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.963 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.967 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.967 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.967 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.967 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.967 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.967 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.968 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.968 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.978 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.978 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.998 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:16.998 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.002 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.002 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.003 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.003 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.003 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.003 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.003 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.003 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.013 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.014 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.024 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.024 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.028 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.028 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.028 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.029 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.029 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.029 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.029 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.029 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.041 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.041 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.060 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.061 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.065 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.065 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.065 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.065 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.065 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.066 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.066 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.066 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.076 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.077 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.087 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.087 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.092 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.092 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.092 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.092 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.093 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.093 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.093 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.093 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.104 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.104 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.233 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.233 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.239 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.239 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.240 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.240 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.240 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.240 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.240 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.241 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.278 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:08:17.281 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:08:17.341 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:08:17.341 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:27:48.778 UTC] TCPMgr.cpp:327 : Debug: "发送消息ID:" 1005 "长度:" 51
+[08:30:49.361 UTC] TCPMgr.cpp:112 : Debug: Error:  "The remote host closed the connection"
+[08:30:49.361 UTC] TCPMgr.cpp:120 : Debug: "远程主机关闭连接!!!"
+[08:30:49.361 UTC] TCPMgr.cpp:141 : Debug: "连接断开!!!"
+[08:30:49.569 UTC] qcoreapplication.cpp:1517 : Warning: QCoreApplication::postEvent: Unexpected null receiver
+[08:30:49.569 UTC] mainWindow.cpp:129 : Debug: Switch to LoginWidget
+[08:30:49.569 UTC] TCPMgr.cpp:311 : Debug: "开始连接服务器..."
+[08:30:49.569 UTC] TCPMgr.cpp:313 : Debug: "127.0.0.1"
+[08:30:51.609 UTC] TCPMgr.cpp:112 : Debug: Error:  "Connection refused"
+[08:30:51.610 UTC] TCPMgr.cpp:116 : Debug: "连接被拒绝!!!"
+[08:30:51.610 UTC] LoginWidget.cpp:340 : Debug: "网络异常,无法登录"

@@ -1,0 +1,1818 @@
+[08:12:04.896 UTC] :0 : Debug: "启动心跳定时器..."
+[08:12:04.903 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:12:04.904 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:12:04.905 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:12:04.905 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:12:05.117 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:12:05.164 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:12:05.167 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:12:05.172 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:12:05.172 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:12:05.172 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.172 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.172 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.172 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.172 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.172 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.172 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.172 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.175 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.175 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.176 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.176 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.176 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.176 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.176 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.176 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.176 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.176 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.177 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.177 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.178 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:12:05.178 UTC] :0 : Debug: set play time: "\u0005"
+[08:12:05.178 UTC] :0 : Debug: DeviceCount: 1
+[08:12:05.178 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:12:05.178 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.178 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.180 UTC] :0 : Debug: Unknown property cursor
+[08:12:05.186 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.186 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.186 UTC] :0 : Debug: Unknown property cursor
+[08:12:05.187 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.187 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.187 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.187 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.187 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.187 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.187 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.187 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.188 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.188 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.189 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:12:05.192 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.192 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.192 UTC] :0 : Debug: Unknown property cursor
+[08:12:05.193 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.193 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.193 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.193 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.193 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.193 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.193 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.193 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.194 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.194 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.196 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.196 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.196 UTC] :0 : Debug: Unknown property cursor
+[08:12:05.197 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.197 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.197 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.197 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.197 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.197 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.197 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.197 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.198 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.198 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.201 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.201 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.201 UTC] :0 : Debug: Unknown property cursor
+[08:12:05.202 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.202 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.202 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.202 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.202 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.202 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.202 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.202 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.203 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.203 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.206 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.206 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.207 UTC] :0 : Debug: Unknown property cursor
+[08:12:05.208 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.208 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.208 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.208 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.208 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.208 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.208 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.208 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.209 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.209 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.210 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.210 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.211 UTC] :0 : Debug: Unknown property cursor
+[08:12:05.211 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.211 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.211 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.211 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.211 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.211 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.211 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.211 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.212 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.212 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.216 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.216 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.216 UTC] :0 : Debug: Unknown property cursor
+[08:12:05.217 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.217 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.217 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.217 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.217 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.217 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.217 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.217 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.218 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.218 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.219 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.220 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.221 UTC] :0 : Debug: Unknown property cursor
+[08:12:05.221 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.221 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.221 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.221 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.221 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.221 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.221 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.221 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.223 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.223 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.375 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.375 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.376 UTC] :0 : Debug: Unknown property cursor
+[08:12:05.377 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.377 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.377 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.377 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.377 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.377 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.377 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.377 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.406 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:12:05.408 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:12:05.432 UTC] :0 : Debug: Unknown property letter-spacing
+[08:12:05.432 UTC] :0 : Debug: Unknown property letter-spacing
+[08:14:06.630 UTC] :0 : Debug: "启动心跳定时器..."
+[08:14:06.637 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:14:06.637 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:14:06.638 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:14:06.639 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:14:06.888 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:14:06.937 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:14:06.942 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:14:06.948 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:14:06.948 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:14:06.956 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:14:06.957 UTC] :0 : Debug: set play time: "5"
+[08:14:06.957 UTC] :0 : Debug: DeviceCount: 1
+[08:14:06.957 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:14:06.959 UTC] :0 : Debug: Unknown property cursor
+[08:14:06.968 UTC] :0 : Debug: Unknown property cursor
+[08:14:06.970 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:14:06.974 UTC] :0 : Debug: Unknown property cursor
+[08:14:06.979 UTC] :0 : Debug: Unknown property cursor
+[08:14:06.982 UTC] :0 : Debug: Unknown property cursor
+[08:14:06.989 UTC] :0 : Debug: Unknown property cursor
+[08:14:06.992 UTC] :0 : Debug: Unknown property cursor
+[08:14:06.999 UTC] :0 : Debug: Unknown property cursor
+[08:14:07.004 UTC] :0 : Debug: Unknown property cursor
+[08:14:07.207 UTC] :0 : Debug: Unknown property cursor
+[08:14:07.238 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:14:07.240 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:15:09.829 UTC] :0 : Debug: "启动心跳定时器..."
+[08:15:09.837 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:15:09.837 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:15:09.838 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:15:09.838 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:15:10.073 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:15:10.125 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:15:10.129 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:15:10.134 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:15:10.134 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:15:10.140 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:15:10.140 UTC] :0 : Debug: set play time: "5"
+[08:15:10.140 UTC] :0 : Debug: DeviceCount: 1
+[08:15:10.140 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:15:10.150 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:15:10.362 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:15:10.365 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:15:42.498 UTC] :0 : Debug: "启动心跳定时器..."
+[08:15:42.504 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:15:42.504 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:15:42.505 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:15:42.505 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:15:42.706 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:15:42.749 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:15:42.752 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:15:42.757 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:15:42.757 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:15:42.763 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:15:42.763 UTC] :0 : Debug: set play time: "5"
+[08:15:42.763 UTC] :0 : Debug: DeviceCount: 1
+[08:15:42.763 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:15:42.772 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:15:42.981 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:15:42.983 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:16:44.395 UTC] :0 : Debug: "启动心跳定时器..."
+[08:16:44.403 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:16:44.403 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:16:44.405 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:16:44.405 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:16:44.692 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:16:44.744 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:16:44.748 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:16:44.754 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:16:44.754 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:16:44.761 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:16:44.761 UTC] :0 : Debug: set play time: "5"
+[08:16:44.761 UTC] :0 : Debug: DeviceCount: 1
+[08:16:44.761 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:16:44.774 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:16:45.004 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:16:45.006 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:16:50.071 UTC] :0 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:16:50.071 UTC] :0 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:16:50.071 UTC] :0 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:16:52.358 UTC] :0 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:16:52.359 UTC] :0 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:25:30.169 UTC] :0 : Debug: "启动心跳定时器..."
+[08:25:30.176 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:25:30.176 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:25:30.177 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:25:30.177 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:25:30.367 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:25:30.409 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:25:30.412 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:25:30.417 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:25:30.417 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:25:30.422 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:25:30.422 UTC] :0 : Debug: set play time: "5"
+[08:25:30.422 UTC] :0 : Debug: DeviceCount: 1
+[08:25:30.422 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:25:30.431 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:25:30.681 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:25:30.683 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:26:18.487 UTC] :0 : Warning: mkdir failed: "adb.exe: no devices/emulators found"
+[08:26:18.560 UTC] :0 : Debug: 开始安装 "DemandClient"
+[08:26:18.622 UTC] :0 : Debug: 开始安装 "PVP"
+[08:26:18.680 UTC] :0 : Debug: "安装完成"
+[08:26:26.251 UTC] :0 : Warning: mkdir failed: "adb.exe: no devices/emulators found"
+[08:26:26.319 UTC] :0 : Debug: 开始安装 "DemandClient"
+[08:26:26.379 UTC] :0 : Debug: 开始安装 "PVP"
+[08:26:26.442 UTC] :0 : Debug: "安装完成"
+[08:27:17.172 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[08:27:17.191 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:27:17.192 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:27:17.203 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:27:17.204 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:27:17.874 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:27:18.001 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:27:18.049 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:27:18.068 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:27:18.069 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:27:18.108 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:27:18.110 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[08:27:18.111 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[08:27:18.111 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:27:18.175 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:27:18.726 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:27:18.729 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:27:23.438 UTC] ADBTools.cpp:222 : Warning: mkdir failed: "adb.exe: no devices/emulators found"
+[08:27:23.505 UTC] ADBTools.cpp:302 : Debug: 开始安装 "DemandClient"
+[08:27:23.566 UTC] ADBTools.cpp:302 : Debug: 开始安装 "PVP"
+[08:27:23.631 UTC] InstallWidget.cpp:361 : Debug: "安装完成"
+[08:34:41.796 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[08:34:41.813 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:34:41.813 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:34:41.817 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:34:41.819 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:34:42.477 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:34:42.603 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:34:42.651 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:34:42.664 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:34:42.664 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:34:42.705 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:34:42.706 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[08:34:42.707 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[08:34:42.707 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:34:42.763 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:34:43.251 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:34:43.254 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:34:46.019 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:34:50.314 UTC] ADBTools.cpp:222 : Warning: mkdir failed: "adb.exe: no devices/emulators found"
+[08:34:50.381 UTC] ADBTools.cpp:302 : Debug: 开始安装 "DemandClient"
+[08:34:50.440 UTC] ADBTools.cpp:302 : Debug: 开始安装 "PVP"
+[08:34:50.511 UTC] InstallWidget.cpp:361 : Debug: "安装完成"
+[08:34:55.486 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:36:24.016 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[08:36:24.032 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:36:24.033 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:36:24.037 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:36:24.039 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:36:24.687 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:36:24.800 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:36:24.846 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:36:24.859 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:36:24.859 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:36:24.861 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.861 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.861 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.862 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.862 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.862 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.862 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.863 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.885 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.885 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.886 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.887 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.887 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.887 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.887 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.887 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.888 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.888 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.898 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.898 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.903 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:36:24.904 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[08:36:24.904 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[08:36:24.905 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:36:24.946 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.946 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.946 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.946 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.946 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.947 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.947 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.947 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.955 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.956 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.958 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:36:24.977 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.977 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.977 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.978 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.978 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.978 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.978 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.978 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.988 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:24.988 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.011 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.011 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.011 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.011 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.011 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.011 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.012 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.012 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.021 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.021 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.043 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.044 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.044 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.044 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.044 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.045 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.045 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.045 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.056 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.056 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.087 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.088 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.088 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.088 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.088 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.089 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.089 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.089 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.098 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.098 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.116 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.117 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.117 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.117 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.117 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.117 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.118 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.118 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.126 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.126 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.154 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.155 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.155 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.155 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.155 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.155 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.156 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.156 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.165 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.166 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.186 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.186 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.187 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.187 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.187 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.187 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.187 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.188 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.197 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.197 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.388 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.388 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.388 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.388 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.389 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.389 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.389 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.389 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.436 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:36:25.438 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:36:25.509 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:25.509 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:36:29.408 UTC] ADBTools.cpp:222 : Warning: mkdir failed: "adb.exe: no devices/emulators found"
+[08:36:29.476 UTC] ADBTools.cpp:302 : Debug: 开始安装 "DemandClient"
+[08:36:29.537 UTC] ADBTools.cpp:302 : Debug: 开始安装 "PVP"
+[08:36:29.611 UTC] InstallWidget.cpp:363 : Debug: "安装完成"
+[08:37:31.051 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[08:37:31.066 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:37:31.066 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:37:31.072 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:37:31.073 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:37:31.729 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:37:31.844 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:37:31.891 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:37:31.904 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:37:31.904 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:37:31.905 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.905 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.906 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.906 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.906 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.906 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.907 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.907 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.927 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.927 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.929 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.929 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.929 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.929 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.929 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.929 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.929 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.931 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.942 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.942 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:31.947 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:37:31.949 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[08:37:31.949 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[08:37:31.949 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:37:32.003 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.004 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.004 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.004 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.004 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.005 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.005 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.005 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.014 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.015 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.019 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:37:32.041 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.042 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.042 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.042 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.044 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.044 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.044 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.044 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.053 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.054 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.078 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.078 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.078 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.078 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.079 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.079 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.079 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.079 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.089 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.089 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.113 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.113 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.113 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.113 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.113 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.114 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.114 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.114 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.125 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.125 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.160 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.160 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.161 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.161 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.161 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.161 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.161 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.161 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.172 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.172 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.195 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.195 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.195 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.196 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.196 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.196 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.196 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.196 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.207 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.208 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.236 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.237 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.237 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.237 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.237 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.237 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.238 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.238 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.247 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.247 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.265 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.265 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.266 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.266 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.266 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.266 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.267 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.267 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.278 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.278 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.466 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.467 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.467 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.467 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.467 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.468 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.468 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.468 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.513 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:37:32.516 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:37:32.585 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:32.586 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:37:38.293 UTC] ADBTools.cpp:222 : Warning: mkdir failed: "adb.exe: no devices/emulators found"
+[08:37:38.361 UTC] ADBTools.cpp:302 : Debug: 开始安装 "DemandClient"
+[08:37:38.425 UTC] ADBTools.cpp:302 : Debug: 开始安装 "PVP"
+[08:37:38.496 UTC] InstallWidget.cpp:363 : Debug: "安装完成"
+[08:39:48.273 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[08:39:48.287 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:39:48.288 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:39:48.293 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:39:48.294 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:39:49.022 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:39:49.138 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:39:49.189 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:39:49.203 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:39:49.203 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:39:49.205 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.205 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.205 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.205 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.205 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.206 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.206 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.206 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.224 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.225 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.227 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.227 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.227 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.227 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.228 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.228 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.228 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.228 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.239 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.239 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.244 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:39:49.245 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[08:39:49.246 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[08:39:49.246 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:39:49.246 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.246 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.294 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.294 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.305 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.306 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.306 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.306 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.307 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.307 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.307 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.308 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.321 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.322 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.325 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:39:49.339 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.339 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.347 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.348 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.348 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.348 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.348 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.349 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.349 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.349 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.357 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.358 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.374 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.374 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.381 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.381 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.381 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.382 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.382 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.382 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.382 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.382 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.392 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.393 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.405 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.405 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.413 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.413 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.414 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.414 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.414 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.414 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.415 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.415 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.425 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.425 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.452 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.452 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.460 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.460 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.461 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.461 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.461 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.462 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.462 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.462 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.471 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.471 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.490 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.491 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.503 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.503 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.503 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.503 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.504 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.504 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.504 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.504 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.515 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.515 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.542 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.542 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.551 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.552 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.552 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.552 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.552 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.553 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.553 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.553 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.563 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.564 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.577 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.577 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.586 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.586 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.587 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.587 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.587 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.587 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.587 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.588 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.597 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.598 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.786 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.786 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.796 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.796 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.796 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.797 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.797 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.797 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.797 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.797 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.833 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:39:49.837 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:39:49.911 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:49.912 UTC] qstylesheetstyle.cpp:1047 : Debug: Unknown property letter-spacing
+[08:39:53.439 UTC] ADBTools.cpp:222 : Warning: mkdir failed: "adb.exe: no devices/emulators found"
+[08:39:53.507 UTC] ADBTools.cpp:302 : Debug: 开始安装 "DemandClient"
+[08:39:53.566 UTC] ADBTools.cpp:302 : Debug: 开始安装 "PVP"
+[08:39:53.629 UTC] InstallWidget.cpp:363 : Debug: "安装完成"
+[08:45:15.804 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[08:45:15.821 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:45:15.823 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:45:15.830 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:45:15.834 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:45:16.492 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:45:16.620 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:45:16.674 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:45:16.690 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:45:16.690 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:45:16.742 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:45:16.743 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[08:45:16.744 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[08:45:16.744 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:45:16.820 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:45:17.395 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:45:17.400 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:45:21.346 UTC] ADBTools.cpp:222 : Warning: mkdir failed: "adb.exe: no devices/emulators found"
+[08:45:21.415 UTC] ADBTools.cpp:302 : Debug: 开始安装 "DemandClient"
+[08:45:21.477 UTC] ADBTools.cpp:302 : Debug: 开始安装 "PVP"
+[08:45:21.543 UTC] InstallWidget.cpp:360 : Debug: "安装完成"
+[08:55:24.931 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[08:55:24.946 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:55:24.946 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:55:24.950 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:55:24.952 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:55:25.592 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:55:25.712 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:55:25.761 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:55:25.776 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:55:25.776 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:55:25.817 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:55:25.819 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[08:55:25.819 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[08:55:25.820 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:55:25.880 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:55:26.348 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:55:26.351 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:55:30.096 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:55:31.403 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:55:36.083 UTC] ADBTools.cpp:57 : Warning: No device found
+[08:55:36.219 UTC] ADBTools.cpp:233 : Warning: mkdir failed: "adb.exe: no devices/emulators found"
+[08:55:36.282 UTC] ADBTools.cpp:313 : Debug: 开始安装 "DemandClient"
+[08:55:36.345 UTC] ADBTools.cpp:313 : Debug: 开始安装 "PVP"
+[08:55:36.414 UTC] InstallWidget.cpp:367 : Debug: "安装完成"
+[08:56:19.230 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[08:56:19.246 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:56:19.247 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:56:19.253 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:56:19.255 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:56:19.957 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:56:20.069 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:56:20.114 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:56:20.128 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:56:20.128 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:56:20.168 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:56:20.169 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[08:56:20.170 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[08:56:20.170 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:56:20.222 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:56:20.706 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:56:20.709 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:56:23.117 UTC] ADBTools.cpp:57 : Warning: No device found
+[08:56:25.823 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:27.154 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:29.735 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:29.735 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:29.736 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:32.648 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:32.648 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:32.649 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:33.471 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:33.473 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:33.655 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:33.656 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:33.848 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:33.849 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:34.032 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:34.033 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:34.231 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:34.232 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:36.039 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:36.040 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:36.223 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:56:36.224 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[08:57:14.925 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[08:57:14.942 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:57:14.942 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:57:14.948 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:57:14.950 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:57:15.649 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:57:15.768 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:57:15.823 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:57:15.838 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:57:15.838 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:57:15.872 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:57:15.874 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[08:57:15.874 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[08:57:15.874 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:57:15.926 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:57:16.421 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:57:16.424 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:57:19.733 UTC] ADBTools.cpp:57 : Warning: No device found
+[08:59:55.156 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[08:59:55.170 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:59:55.170 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:59:55.175 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[08:59:55.176 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[08:59:55.804 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:59:55.919 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[08:59:55.966 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:59:55.979 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:59:55.979 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[08:59:56.013 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:59:56.014 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[08:59:56.014 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[08:59:56.014 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[08:59:56.065 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[08:59:56.482 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[08:59:56.484 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[08:59:59.689 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:00:00.680 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:00:08.916 UTC] ADBTools.cpp:57 : Warning: No device found
+[09:01:29.603 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[09:01:29.617 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:01:29.618 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:01:29.622 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:01:29.623 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:01:30.214 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:01:30.322 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:01:30.366 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:01:30.378 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:01:30.378 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:01:30.409 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:01:30.410 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:01:30.411 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[09:01:30.411 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:01:30.459 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:01:30.890 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:01:30.892 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:01:33.500 UTC] ADBTools.cpp:57 : Warning: No device found
+[09:08:44.292 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[09:08:44.305 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:08:44.306 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:08:44.311 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:08:44.312 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:08:44.949 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:08:45.059 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:08:45.103 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:08:45.115 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:08:45.115 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:08:45.146 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:08:45.147 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:08:45.148 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[09:08:45.148 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:08:45.200 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:08:45.676 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:08:45.679 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:08:48.453 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:08:52.142 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:08:52.142 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:08:52.764 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:08:54.783 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:08:56.549 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:08:59.058 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:09:00.603 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:09:02.594 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:09:04.760 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:09:07.852 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:09:10.342 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:09:12.310 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:09:14.149 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:09:16.146 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:09:20.414 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:09:23.385 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:11:15.272 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[09:11:15.284 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:11:15.284 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:11:15.288 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:11:15.291 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:11:15.878 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:11:15.987 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:11:16.031 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:11:16.043 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:11:16.043 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:11:16.076 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:11:16.077 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:11:16.077 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[09:11:16.077 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:11:16.126 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:11:16.536 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:11:16.543 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:11:19.591 UTC] ADBTools.cpp:57 : Warning: No device found
+[09:11:29.797 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[09:11:29.810 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:11:29.810 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:11:29.814 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:11:29.816 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:11:30.409 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:11:30.525 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:11:30.570 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:11:30.583 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:11:30.583 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:11:30.615 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:11:30.616 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:11:30.617 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[09:11:30.617 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:11:30.668 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:11:31.092 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:11:31.095 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:12:59.471 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[09:12:59.484 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:12:59.485 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:12:59.489 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:12:59.491 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:13:00.092 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:13:00.201 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:13:00.245 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:13:00.257 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:13:00.258 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:13:00.289 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:13:00.290 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:13:00.290 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[09:13:00.290 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:13:00.339 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:13:00.755 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:13:00.758 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:15:06.780 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[09:15:06.794 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:15:06.794 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:15:06.798 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:15:06.800 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:15:07.395 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:15:07.504 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:15:07.548 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:15:07.561 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:15:07.561 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:15:07.591 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:15:07.592 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:15:07.593 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[09:15:07.593 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:15:07.642 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:15:08.039 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:15:08.042 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:15:10.709 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:15:11.446 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:16:24.530 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[09:16:24.544 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:16:24.545 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:16:24.549 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:16:24.550 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:16:25.151 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:16:25.261 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:16:25.305 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:16:25.318 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:16:25.319 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:16:25.350 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:16:25.351 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:16:25.351 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[09:16:25.351 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:16:25.400 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:16:25.801 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:16:25.803 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:16:28.942 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:16:28.942 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:16:30.333 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:16:57.127 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[09:16:57.139 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:16:57.139 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:16:57.144 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:16:57.146 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:16:57.730 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:16:57.845 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:16:57.892 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:16:57.904 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:16:57.904 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:16:57.936 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:16:57.937 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:16:57.937 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[09:16:57.937 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:16:57.988 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:16:58.387 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:16:58.389 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:17:01.423 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:17:01.423 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:17:01.423 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:17:03.367 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:17:03.367 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:18:40.758 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[09:18:40.771 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:18:40.771 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:18:40.775 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:18:40.776 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:18:41.362 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:18:41.475 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:18:41.520 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:18:41.533 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:18:41.533 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:18:41.570 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:18:41.571 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:18:41.571 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[09:18:41.572 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:18:41.623 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:18:42.022 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:18:42.024 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:18:46.746 UTC] ADBTools.cpp:57 : Warning: No device found
+[09:19:14.798 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:19:15.893 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:22:45.959 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[09:22:45.972 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:45.972 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:45.976 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:22:45.978 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:22:46.564 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:22:46.678 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:22:46.724 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:46.736 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:22:46.736 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:22:46.768 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:46.769 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:22:46.769 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[09:22:46.769 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:22:46.818 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:47.228 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:22:47.230 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:22:50.549 UTC] UDPBroadCaster.cpp:198 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:22:50.835 UTC] UDPBroadCaster.cpp:219 : Debug: "设备不存在 " "PA9410MGK3190229G"
+[09:22:53.318 UTC] ADBTools.cpp:313 : Debug: 开始安装 "DemandClient"
+[09:22:57.918 UTC] ADBTools.cpp:313 : Debug: 开始安装 "PVP"
+[09:23:03.436 UTC] InstallWidget.cpp:373 : Debug: "安装完成"
+[09:23:03.557 UTC] TCPMgr.cpp:283 : Debug: "AddUserDeviceResponse"  err is 6
+[09:23:05.445 UTC] DeviceListWidget.cpp:147 : Debug: add device failed
+[09:23:28.287 UTC] UDPBroadCaster.cpp:317 : Debug: 插入用户  DeviceID =  "PA9410MGK3190229G"
+[09:23:28.287 UTC] UDPBroadCaster.cpp:348 : Debug: "收到广播回包：Test2_2"
+[09:23:28.287 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:28.288 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:28.289 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:28.289 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:28.319 UTC] UDPBroadCaster.cpp:504 : Debug: "收到修改玩家队伍回包：Blue"
+[09:23:28.319 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:38.304 UTC] UDPBroadCaster.cpp:307 : Debug: "开始发送心跳包"
+[09:23:39.316 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:39.376 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：Test2_2"
+[09:23:39.376 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:39.377 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:40.307 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:40.327 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：Test2_2"
+[09:23:40.327 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:40.328 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:41.305 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:41.327 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：Test2_2"
+[09:23:41.327 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:41.328 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:42.307 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:42.329 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：Test2_2"
+[09:23:42.329 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:42.330 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:43.313 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:43.351 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：Test2_2"
+[09:23:43.352 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:43.352 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:44.315 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:44.356 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：Test2_2"
+[09:23:44.356 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:44.357 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:45.303 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:45.329 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：Test2_2"
+[09:23:45.329 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:45.330 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:45.353 UTC] UDPBroadCaster.cpp:451 : Debug: "收到修改昵称回包：1"
+[09:23:45.353 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:45.377 UTC] UDPBroadCaster.cpp:451 : Debug: "收到修改昵称回包：1"
+[09:23:45.377 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:45.388 UTC] TCPMgr.cpp:283 : Debug: "AddUserDeviceResponse"  err is 6
+[09:23:45.388 UTC] DeviceListWidget.cpp:147 : Debug: add device failed
+[09:23:45.397 UTC] UDPBroadCaster.cpp:451 : Debug: "收到修改昵称回包：1"
+[09:23:45.398 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:45.408 UTC] TCPMgr.cpp:283 : Debug: "AddUserDeviceResponse"  err is 6
+[09:23:45.408 UTC] DeviceListWidget.cpp:147 : Debug: add device failed
+[09:23:46.304 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:46.317 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:46.317 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:46.317 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:47.305 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:47.340 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:47.340 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:47.341 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:48.313 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:48.368 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:48.368 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:48.369 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:49.313 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:49.327 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:49.327 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:49.328 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:50.305 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:50.329 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:50.329 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:50.330 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:51.303 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:51.331 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:51.331 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:51.332 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:52.311 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:52.355 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:52.355 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:52.356 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:53.305 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:53.331 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:53.332 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:53.332 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:54.310 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:54.326 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:54.326 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:54.326 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:55.314 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:55.334 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:55.334 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:55.335 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:55.465 UTC] UDPBroadCaster.cpp:451 : Debug: "收到修改昵称回包：1"
+[09:23:55.466 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:55.478 UTC] TCPMgr.cpp:283 : Debug: "AddUserDeviceResponse"  err is 6
+[09:23:55.478 UTC] DeviceListWidget.cpp:147 : Debug: add device failed
+[09:23:56.119 UTC] UDPBroadCaster.cpp:483 : Debug: "收到修改玩家时间回包：300"
+[09:23:56.120 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:56.303 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:56.354 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:56.354 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:56.355 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:57.308 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:57.382 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:57.382 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:57.383 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:58.309 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:58.327 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:58.327 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:58.328 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:59.304 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:23:59.340 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:23:59.341 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:23:59.342 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:00.306 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:00.352 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:00.352 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:00.352 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:01.310 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:01.334 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:01.334 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:01.335 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:02.311 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:02.332 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:02.332 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:02.333 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:03.306 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:03.332 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:03.332 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:03.332 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:04.303 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:04.351 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:04.351 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:04.352 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:05.311 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:05.356 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:05.358 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:05.358 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:06.317 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:06.341 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:06.343 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:06.343 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:07.307 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:07.324 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:07.324 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:07.325 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:08.310 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:08.331 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:08.331 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:08.332 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:09.307 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:09.356 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:09.356 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:09.357 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:10.309 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:10.383 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:10.383 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:10.384 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:11.305 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:11.323 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:11.323 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:11.324 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:12.303 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:12.340 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:12.340 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:12.341 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:13.314 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:13.351 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:13.351 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:13.352 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:14.316 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:14.343 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:14.343 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:14.344 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:15.306 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:15.327 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:15.327 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:15.328 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:16.313 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:16.343 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:16.343 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:16.344 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:17.304 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:17.350 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:17.350 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:17.351 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:18.312 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:18.362 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:18.363 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:18.363 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:19.308 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:19.326 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:19.326 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:19.327 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:20.315 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:20.348 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:20.349 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:20.349 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:21.309 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:21.354 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:21.354 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:21.355 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:22.318 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:22.378 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:22.378 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:22.379 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:23.305 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:23.332 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:23.332 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:23.333 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:24.308 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:24.323 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:24.323 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:24.324 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:25.309 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:25.338 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:25.338 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:25.339 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:26.315 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:26.388 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:26.389 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:26.389 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:27.309 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:27.326 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:27.326 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:27.326 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:28.306 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:28.341 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:28.342 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:28.342 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:29.313 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:29.402 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:29.403 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:29.403 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:30.309 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:30.341 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:30.341 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:30.342 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:31.317 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:31.450 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:31.450 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:31.451 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:32.303 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:32.367 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:32.367 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:32.368 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:33.307 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:33.340 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:33.340 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:33.341 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:34.307 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:34.356 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:34.356 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:34.357 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:35.306 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:35.326 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:35.326 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:35.326 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:36.308 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:36.325 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:36.325 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:36.326 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:37.311 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:37.340 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:37.341 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:37.341 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:38.303 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:38.338 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:38.338 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:38.339 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:39.308 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:39.368 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:39.368 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:39.369 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:40.314 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:24:40.328 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:24:40.328 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:24:40.329 UTC] DeviceRowWidget.cpp:281 : Debug: set play time: "5"
+[09:27:27.689 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[09:27:27.707 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:27:27.708 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:27:27.714 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:27:27.716 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:27:28.440 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:27:28.609 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:27:28.672 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:27:28.686 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:27:28.687 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:27:28.727 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:27:28.728 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[09:27:28.729 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:27:28.795 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:27:29.338 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:27:29.341 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:27:30.431 UTC] UDPBroadCaster.cpp:317 : Debug: 插入用户  DeviceID =  "PA9410MGK3190229G"
+[09:27:30.431 UTC] UDPBroadCaster.cpp:348 : Debug: "收到广播回包：1"
+[09:27:30.465 UTC] UDPBroadCaster.cpp:504 : Debug: "收到修改玩家队伍回包：Blue"
+[09:27:33.428 UTC] UDPBroadCaster.cpp:504 : Debug: "收到修改玩家队伍回包：Red"
+[09:27:40.440 UTC] UDPBroadCaster.cpp:307 : Debug: "开始发送心跳包"
+[09:27:41.435 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:41.456 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:42.429 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:42.453 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:43.433 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:43.550 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:44.429 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:44.446 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:45.433 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:45.449 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:46.437 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:46.466 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:47.429 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:47.482 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:48.437 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:48.487 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:49.431 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:49.451 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:50.438 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:50.461 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:51.431 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:51.447 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:52.442 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:52.477 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:53.434 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:53.465 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:54.428 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:54.451 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:55.438 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:55.532 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:56.443 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:56.466 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:57.438 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:57.460 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:58.436 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:58.450 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:27:59.431 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:27:59.464 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:28:00.443 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:00.476 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:28:01.437 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:01.455 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：1"
+[09:28:02.282 UTC] UDPBroadCaster.cpp:451 : Debug: "收到修改昵称回包：10"
+[09:28:02.303 UTC] UDPBroadCaster.cpp:451 : Debug: "收到修改昵称回包：10"
+[09:28:02.319 UTC] UDPBroadCaster.cpp:451 : Debug: "收到修改昵称回包：10"
+[09:28:02.323 UTC] TCPMgr.cpp:283 : Debug: "AddUserDeviceResponse"  err is 6
+[09:28:02.323 UTC] DeviceListWidget.cpp:147 : Debug: add device failed
+[09:28:02.337 UTC] TCPMgr.cpp:283 : Debug: "AddUserDeviceResponse"  err is 6
+[09:28:02.337 UTC] DeviceListWidget.cpp:147 : Debug: add device failed
+[09:28:02.436 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:02.450 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:03.430 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:03.452 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:04.429 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:04.443 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:05.434 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:05.479 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:06.429 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:06.452 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:07.440 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:07.464 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:08.439 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:08.457 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:09.435 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:09.560 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:10.435 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:10.453 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:11.431 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:11.435 UTC] UDPBroadCaster.cpp:483 : Debug: "收到修改玩家时间回包：600"
+[09:28:11.453 UTC] UDPBroadCaster.cpp:483 : Debug: "收到修改玩家时间回包：600"
+[09:28:11.475 UTC] UDPBroadCaster.cpp:483 : Debug: "收到修改玩家时间回包：600"
+[09:28:11.495 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:12.441 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:12.465 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:13.432 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:13.482 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:14.440 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:14.461 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:15.433 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:15.463 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:16.430 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:16.449 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:17.440 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:17.464 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:18.440 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:18.481 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:19.431 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:19.446 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:20.431 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:20.448 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:21.428 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:21.458 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:21.559 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:28:22.434 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:22.475 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:23.433 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:23.450 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:24.442 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:24.514 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:25.437 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:25.455 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:26.429 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:26.477 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:27.440 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:27.451 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:28.432 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:28.444 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:29.441 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:29.463 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:30.437 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:30.474 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:31.433 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:31.454 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:32.429 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:32.448 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:33.437 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:33.520 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:34.428 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:34.454 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:35.438 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:35.571 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:36.434 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:36.460 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:37.435 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:37.472 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:38.439 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:38.461 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:39.432 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:39.464 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:40.428 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:40.447 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:28:41.440 UTC] UDPBroadCaster.cpp:100 : Debug: 发送心跳包
+[09:28:41.517 UTC] UDPBroadCaster.cpp:379 : Debug: "收到心跳回包：10"
+[09:39:36.612 UTC] TCPMgr.cpp:306 : Debug: "启动心跳定时器..."
+[09:39:36.626 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:36.627 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:36.631 UTC] qlayout.cpp:148 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:39:36.633 UTC] qwidget.cpp:9987 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:39:36.633 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:36.743 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:36.852 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:36.976 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:37.096 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:37.235 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:39:37.236 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:37.357 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:39:37.411 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:37.427 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:39:37.427 UTC] qsvgtinydocument.cpp:172 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:39:37.460 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:37.461 UTC] DeviceListWidget.cpp:325 : Debug: DeviceCount: 1
+[09:39:37.461 UTC] RoomWidget.cpp:130 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:39:37.516 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:38.000 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:39:38.006 UTC] GameCenterWidget.cpp:18 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:39:47.506 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:47.608 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:39:49.001 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:49.102 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:39:50.169 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:50.261 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:39:51.209 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:51.302 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:39:52.264 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:52.372 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:39:55.240 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:55.340 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:39:59.489 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:59.590 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:39:59.714 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:39:59.808 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:39:59.937 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:40:00.034 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:40:00.154 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:40:00.260 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:40:00.377 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:40:00.478 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:40:00.562 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:40:00.661 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:40:00.744 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:40:00.834 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:40:00.954 UTC] qpnghandler.cpp:525 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:40:01.046 UTC] CarouselWidget.cpp:250 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[09:53:58.453 UTC] :0 : Debug: "启动心跳定时器..."
+[09:53:58.458 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:53:58.458 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:53:58.459 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:53:58.459 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:53:58.460 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:53:58.493 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:53:58.524 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:53:58.560 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:53:58.592 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:53:58.625 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:53:58.625 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:53:58.657 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:53:58.660 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:53:58.666 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:53:58.666 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:53:58.671 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:53:58.672 UTC] :0 : Debug: DeviceCount: 1
+[09:53:58.672 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:53:58.680 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:53:58.870 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:53:58.872 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[06:41:03.273 UTC] :0 : Debug: "启动心跳定时器..."
+[06:41:03.279 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:41:03.279 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:41:03.280 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[06:41:03.280 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[06:41:03.280 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:41:03.313 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:41:03.344 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:41:03.379 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:41:03.412 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:41:03.445 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[06:41:03.445 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:41:03.477 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[06:41:03.480 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:41:03.484 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[06:41:03.484 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[06:41:03.489 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:41:03.489 UTC] :0 : Debug: DeviceCount: 1
+[06:41:03.489 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[06:41:03.497 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:41:03.676 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[06:41:03.678 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[06:41:04.747 UTC] :0 : Debug: 插入用户  DeviceID =  "PA9410MGK3190229G"
+[06:41:04.747 UTC] :0 : Debug: "收到广播回包：1"
+[06:41:04.761 UTC] :0 : Debug: "收到修改玩家队伍回包：Blue"
+[06:41:14.747 UTC] :0 : Debug: "开始发送心跳包"
+[06:41:15.733 UTC] :0 : Debug: 发送心跳包
+[06:41:15.823 UTC] :0 : Debug: "收到心跳回包：1"
+[06:41:16.738 UTC] :0 : Debug: 发送心跳包
+[06:41:16.770 UTC] :0 : Debug: "收到心跳回包：1"
+[06:41:17.744 UTC] :0 : Debug: 发送心跳包
+[06:41:17.762 UTC] :0 : Debug: "收到心跳回包：1"
+[06:41:18.733 UTC] :0 : Debug: 发送心跳包
+[06:41:18.790 UTC] :0 : Debug: "收到心跳回包：1"
+[06:41:19.105 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:41:19.733 UTC] :0 : Debug: 发送心跳包
+[06:41:19.818 UTC] :0 : Debug: "收到心跳回包：1"
+[06:41:20.293 UTC] :0 : Debug: "收到修改昵称回包：1"
+[06:41:20.293 UTC] :0 : Debug: User device updated:  "PA9410MGK3190229G"  with nick:  "1"
+[06:41:20.734 UTC] :0 : Debug: 发送心跳包
+[06:41:20.755 UTC] :0 : Debug: "收到心跳回包：1"
+[06:41:21.215 UTC] :0 : Debug: "收到修改昵称回包：1"
+[06:41:21.215 UTC] :0 : Debug: User device updated:  "PA9410MGK3190229G"  with nick:  "1"
+[06:41:21.233 UTC] :0 : Debug: "AddUserDeviceResponse"  err is 6
+[06:41:21.233 UTC] :0 : Debug: add device failed
+[06:41:21.745 UTC] :0 : Debug: 发送心跳包
+[06:41:21.771 UTC] :0 : Debug: "收到心跳回包：1"
+[06:41:22.734 UTC] :0 : Debug: 发送心跳包
+[06:41:22.785 UTC] :0 : Debug: "收到心跳回包：1"
+[06:41:23.740 UTC] :0 : Debug: 发送心跳包
+[06:41:23.810 UTC] :0 : Debug: "收到心跳回包：1"
+[06:41:24.745 UTC] :0 : Debug: 发送心跳包
+[06:41:24.772 UTC] :0 : Debug: "收到心跳回包：1"
+[06:41:25.746 UTC] :0 : Debug: 发送心跳包
+[06:41:25.769 UTC] :0 : Debug: "收到心跳回包：1"
+[06:41:26.735 UTC] :0 : Debug: 发送心跳包
+[06:41:26.779 UTC] :0 : Debug: "收到心跳回包：1"
+[06:41:27.735 UTC] :0 : Debug: 发送心跳包
+[06:41:27.805 UTC] :0 : Debug: "收到心跳回包：1"
+[06:41:28.733 UTC] :0 : Debug: 发送心跳包
+[06:41:28.831 UTC] :0 : Debug: "收到心跳回包：1"
+[06:42:10.063 UTC] :0 : Debug: "启动心跳定时器..."
+[06:42:10.068 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:42:10.068 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:42:10.069 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[06:42:10.069 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[06:42:10.070 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:42:10.100 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:42:10.131 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:42:10.166 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:42:10.197 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:42:10.230 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[06:42:10.230 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:42:10.262 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[06:42:10.265 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:42:10.269 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[06:42:10.269 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[06:42:10.274 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:42:10.275 UTC] :0 : Debug: DeviceCount: 1
+[06:42:10.275 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[06:42:10.284 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[06:42:10.461 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[06:42:10.462 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[06:42:11.512 UTC] :0 : Debug: 插入用户  DeviceID =  "PA9410MGK3190229G"
+[06:42:11.512 UTC] :0 : Debug: "收到广播回包：1"
+[06:42:11.526 UTC] :0 : Debug: "收到修改玩家队伍回包：Blue"
+[09:22:46.132 UTC] :0 : Debug: "启动心跳定时器..."
+[09:22:46.138 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:46.139 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:46.140 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:22:46.141 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:22:46.141 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:46.173 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:46.205 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:46.240 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:46.273 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:46.307 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:22:46.307 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:46.339 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:22:46.343 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:46.347 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:22:46.347 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:22:46.352 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:46.352 UTC] :0 : Debug: DeviceCount: 1
+[09:22:46.352 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:22:46.363 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:22:46.558 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:22:46.560 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:22:46.796 UTC] :0 : Debug: 插入用户  DeviceID =  "PA9410MGK3190229G"
+[09:22:46.796 UTC] :0 : Debug: "收到广播回包：1"
+[09:59:28.203 UTC] :0 : Debug: "启动心跳定时器..."
+[09:59:28.209 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:59:28.209 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:59:28.210 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:59:28.210 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:59:28.210 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:59:28.243 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:59:28.275 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:59:28.312 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:59:28.346 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:59:28.379 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:59:28.379 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:59:28.411 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:59:28.415 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:59:28.418 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:59:28.418 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:59:28.422 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:59:28.422 UTC] :0 : Debug: DeviceCount: 1
+[09:59:28.422 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:59:28.430 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:59:28.613 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:59:28.616 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[09:59:28.688 UTC] :0 : Debug: 插入用户  DeviceID =  "PA9410MGK3190229G"
+[09:59:28.688 UTC] :0 : Debug: "收到广播回包：1"
+[10:01:08.267 UTC] :0 : Debug: "启动心跳定时器..."
+[10:01:08.272 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:01:08.273 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:01:08.274 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[10:01:08.275 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[10:01:08.275 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:01:08.307 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:01:08.340 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:01:08.374 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:01:08.406 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:01:08.441 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[10:01:08.441 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:01:08.473 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[10:01:08.477 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:01:08.481 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[10:01:08.481 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[10:01:08.484 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:01:08.484 UTC] :0 : Debug: DeviceCount: 1
+[10:01:08.484 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[10:01:08.491 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:01:08.666 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[10:01:08.668 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[10:01:09.561 UTC] :0 : Debug: 插入用户  DeviceID =  "PA9410MGK3190229G"
+[10:01:09.561 UTC] :0 : Debug: "收到广播回包：1"
+[10:02:23.269 UTC] :0 : Debug: "启动心跳定时器..."
+[10:02:23.275 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:23.275 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:23.276 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[10:02:23.276 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[10:02:23.276 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:23.312 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:23.344 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:23.384 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:23.418 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:23.459 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[10:02:23.460 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:23.494 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[10:02:23.498 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:23.503 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[10:02:23.503 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[10:02:23.507 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:23.508 UTC] :0 : Debug: DeviceCount: 1
+[10:02:23.508 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[10:02:23.515 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:23.705 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[10:02:23.708 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[10:02:24.206 UTC] :0 : Debug: 插入用户  DeviceID =  "PA9410MGK3190229G"
+[10:02:24.206 UTC] :0 : Debug: "收到广播回包：1"
+[10:02:29.224 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:29.254 UTC] :0 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[10:02:29.408 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:29.438 UTC] :0 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[10:02:29.559 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:02:29.588 UTC] :0 : Debug: QSize(489, 107) QSize(864, 544) QSize(864, 500) QSize(920, 744)
+[10:02:34.214 UTC] :0 : Debug: "开始发送心跳包"
+[10:06:13.419 UTC] :0 : Debug: "启动心跳定时器..."
+[10:06:13.425 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:06:13.425 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:06:13.426 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[10:06:13.426 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[10:06:13.426 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:06:13.459 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:06:13.490 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:06:13.525 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:06:13.558 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:06:13.592 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[10:06:13.592 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:06:13.624 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[10:06:13.628 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:06:13.632 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[10:06:13.632 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[10:06:13.635 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:06:13.636 UTC] :0 : Debug: DeviceCount: 1
+[10:06:13.636 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[10:06:13.644 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[10:06:13.825 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[10:06:13.827 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[10:06:14.193 UTC] :0 : Debug: 插入用户  DeviceID =  "PA9410MGK3190229G"
+[10:06:14.194 UTC] :0 : Debug: "收到广播回包：1"
+[09:26:04.831 UTC] :0 : Debug: "启动心跳定时器..."
+[09:26:04.839 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:26:04.839 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:26:04.840 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[09:26:04.840 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[09:26:04.840 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:26:04.872 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:26:04.904 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:26:04.940 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:26:04.973 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:26:05.007 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:26:05.007 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:26:05.038 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[09:26:05.042 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:26:05.048 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:26:05.048 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[09:26:05.055 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:26:05.055 UTC] :0 : Debug: DeviceCount: 1
+[09:26:05.055 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[09:26:05.066 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[09:26:05.266 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[09:26:05.268 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[07:49:45.467 UTC] :0 : Debug: "启动心跳定时器..."
+[07:49:45.473 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:49:45.473 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:49:45.474 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[07:49:45.474 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[07:49:45.474 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:49:45.505 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:49:45.536 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:49:45.573 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:49:45.607 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:49:45.642 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[07:49:45.643 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:49:45.677 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[07:49:45.682 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:49:45.687 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[07:49:45.687 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[07:49:45.690 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:49:45.690 UTC] :0 : Debug: DeviceCount: 1
+[07:49:45.690 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (1/6)"
+[07:49:45.698 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:49:45.898 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[07:49:45.901 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[07:49:47.011 UTC] :0 : Debug: 该设备未添加到设备列表中，不允许使用
+[07:49:47.013 UTC] :0 : Debug: 该设备未添加到设备列表中，不允许使用
+[07:49:47.015 UTC] :0 : Debug: 该设备未添加到设备列表中，不允许使用
+[07:49:48.019 UTC] :0 : Debug: 该设备未添加到设备列表中，不允许使用
+[07:49:48.033 UTC] :0 : Debug: 该设备未添加到设备列表中，不允许使用
+[07:49:48.042 UTC] :0 : Debug: 该设备未添加到设备列表中，不允许使用
+[07:49:48.941 UTC] :0 : Debug: 该设备未添加到设备列表中，不允许使用
+[07:49:48.952 UTC] :0 : Debug: 该设备未添加到设备列表中，不允许使用

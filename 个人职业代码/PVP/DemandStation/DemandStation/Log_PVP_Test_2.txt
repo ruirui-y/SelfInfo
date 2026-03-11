@@ -1,0 +1,26 @@
+[07:25:56.316 UTC] :0 : Debug: "启动心跳定时器..."
+[07:25:56.322 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:25:56.322 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:25:56.324 UTC] :0 : Warning: QLayout: Attempting to add QLayout "" to QWidget "", which already has a layout
+[07:25:56.324 UTC] :0 : Warning: QWidget::setLayout: Cannot set layout to 0
+[07:25:56.324 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:25:56.357 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:25:56.390 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:25:56.425 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:25:56.459 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:25:56.494 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[07:25:56.494 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:25:56.527 UTC] :0 : Debug: QSize(489, 107) QSize(100, 30) QSize(864, 500) QSize(100, 30)
+[07:25:56.531 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:25:56.536 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[07:25:56.536 UTC] :0 : Warning: Cannot open file ':/icons/download.svg', because: No such file or directory
+[07:25:56.539 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:25:56.540 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:25:56.540 UTC] :0 : Debug: DeviceCount: 2
+[07:25:56.540 UTC] :0 : Debug: UpdateTitle:  "玩家数量 (2/6)"
+[07:25:56.553 UTC] :0 : Warning: libpng warning: iCCP: known incorrect sRGB profile
+[07:25:56.818 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[07:25:56.834 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 644)
+[07:25:56.838 UTC] :0 : Debug: GameCenterWidget::resizeEvent size() =  QSize(920, 744)
+[07:25:57.912 UTC] :0 : Debug: 该设备未添加到设备列表中，不允许使用
+[07:26:04.877 UTC] :0 : Debug: 该设备未添加到设备列表中，不允许使用

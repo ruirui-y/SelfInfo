@@ -1,0 +1,956 @@
+QDialog#LoginWidget, #RegisterWidget
+{
+background-color:rgb(255,255,255)
+}
+
+#User_Label, #PassWord_Label
+{
+	color:balck;
+}
+
+#Tip_Label[state='normal']
+{
+	color: green;
+}
+
+#Tip_Label[state='error']
+{
+	color: red;
+}
+
+#PassWord_Visible[state='unvisible']
+{
+	border-image: url(:/demand/Images/unvisible.png);
+}
+
+#PassWord_Visible[state='unvisible_hover']
+{
+	border-image: url(:/demand/Images/unvisible_hover.png);
+}
+
+#PassWord_Visible[state='visible']
+{
+	border-image: url(:/demand/Images/visible.png);
+}
+
+#PassWord_Visible[state='visible_hover']
+{
+	border-image: url(:/demand/Images/visible_hover.png);
+}
+
+#Enter_Visible[state='unvisible']
+{
+	border-image: url(:/demand/Images/unvisible.png);
+}
+
+#Enter_Visible[state='unvisible_hover']
+{
+	border-image: url(:/demand/Images/unvisible_hover.png);
+}
+
+#Enter_Visible[state='visible']
+{
+	border-image: url(:/demand/Images/visible.png);
+}
+
+#Enter_Visible[state='visible_hover']
+{
+	border-image: url(:/demand/Images/visible_hover.png);
+}
+
+#ForgetLabel[state='normal'],#ForgetLabel[state='selected']
+{
+	color:black;
+}
+
+#ForgetLabel[state='normal_hover'],#ForgetLabel[state='selected_hover']
+{
+	color:rgb(42,112,241);
+}
+
+/* 侧边栏 */
+#SideBar
+{
+	background-color:rgb(46,46,46);
+}
+
+/* 安装按钮 */
+#MainIcon[state='normal']
+{
+	border-image: url(:/demand/Images/chat_icon.png);
+}
+
+#MainIcon[state='hover']
+{
+	border-image: url(:/demand/Images/chat_icon_hover.png);
+}
+
+#MainIcon[state='press']
+{
+	border-image: url(:/demand/Images/chat_icon_press.png);
+}
+
+#MainIcon[state='selected_normal']
+{
+	border-image: url(:/demand/Images/chat_icon_press.png);
+}
+
+#MainIcon[state='selected_hover']
+{
+	border-image: url(:/demand/Images/chat_icon_press.png);
+}
+
+#MainIcon[state='selected_press']
+{
+	border-image: url(:/demand/Images/chat_icon_press.png);
+}
+
+/* 设置按钮 */
+#SetIcon[state='normal']
+{
+	border-image: url(:/demand/Images/settings.png);
+}
+
+#SetIcon[state='hover']
+{
+	border-image: url(:/demand/Images/settings_hover.png);
+}
+
+#SetIcon[state='press']
+{
+	border-image: url(:/demand/Images/settings_press.png);
+}
+
+#SetIcon[state='selected_normal']
+{
+	border-image: url(:/demand/Images/settings_press.png);
+}
+
+#SetIcon[state='selected_hover']
+{
+	border-image: url(:/demand/Images/settings_press.png);
+}
+
+#SetIcon[state='selected_press']
+{
+	border-image: url(:/demand/Images/settings_press.png);
+}
+
+
+/* 主窗口 */
+
+
+
+/* 用户列表窗口 */
+#demandWnd
+{
+	background-color: rgb(247,247,247);
+	border: none;
+}
+
+/* 聊天消息项 */ 
+/* 聊天消息 */
+#UserdemandLabel
+{
+	color: rgb(153,153,153);
+	font-size: 12px;
+	font-family: "Microsoft YaHei";
+}
+
+/* 用户名称 */
+#UserNameLabel
+{
+	color: rgb(0,0,0);
+	font-size: 14px;
+	font-weight: normal;
+	font-family: "Microsoft YaHei";
+}
+
+/* 聊天时间 */
+#TimeLabel
+{
+	color:rgb(140,140,140);
+	font-size: 12px;
+	font-family: "Microsoft YaHei";
+}
+
+/* 滚动条 */
+QScrollBar:vertical 
+{
+    background: transparent;
+    width: 4px;													/* 极细滑块宽度 */
+    margin: 0px;
+}
+
+QScrollBar::handle:vertical 
+{
+    background: rgba(0, 0, 0, 0.3);								/* 仅滑块本体，淡灰色 */
+    border-radius: 2px;
+    min-height: 20px;
+}
+
+QScrollBar::add-line:vertical,
+QScrollBar::sub-line:vertical,
+QScrollBar::up-arrow:vertical,
+QScrollBar::down-arrow:vertical,
+QScrollBar::add-page:vertical,
+QScrollBar::sub-page:vertical 
+{
+    background: none;
+    height: 0px;
+}
+/* end */
+
+/* 加载界面 */
+LoadingWnd
+{
+	background: #f2eada;
+}
+
+/* 用户名称 */
+#TitleLabel
+{
+	font-family: "Microsoft YaHei";
+	font-size: 18px;
+	font-weight: normal;
+}
+
+/* 用户输入 */
+#demandEdit
+{
+	background: #ffffff;
+	border: none;
+	font-family: "Microsoft YaHei";
+	font-size: 18px;
+	padding: 5px;
+}
+
+/* 用户信息展示 */
+demandView
+{
+	border: 0px;
+	outline: 0px;
+}
+
+/* 发送窗口背景 */
+#SendWnd 
+{
+    background: #ffffff;
+    border: none;
+}
+
+/* 接收按钮 */
+#RecvBtn[state='normal']
+{
+	background-color: #f0f0f0;
+	color: #2cb46e;
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+	border-radius: 20px;					/* 设置圆角 */
+}
+
+#RecvBtn[state='hover']
+{
+	background: #d2d2d2;
+	color: #2cb46e;
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+	border-radius: 20px;					/* 设置圆角 */
+}
+
+#RecvBtn[state='press']
+{
+	background: #c6c6c6;
+	color: #2cb46e;
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+	border-radius: 20px;					/* 设置圆角 */
+}
+
+/* 发送按钮 */
+#SendBtn[state='normal']
+{
+	background-color: #f0f0f0;
+	color: #2cb46e;
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+	border-radius: 20px;					/* 设置圆角 */
+}
+
+#SendBtn[state='hover']
+{
+	background: #d2d2d2;
+	color: #2cb46e;
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+	border-radius: 20px;					/* 设置圆角 */
+}
+
+#SendBtn[state='press']
+{
+	background: #c6c6c6;
+	color: #2cb46e;
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+	border-radius: 20px;					/* 设置圆角 */
+}
+
+/* 表情包工具 */
+#EmojiLabel[state='normal']
+{
+	border-image: url(:/demand/Images/smile.png);
+}
+
+#EmojiLabel[state='hover']
+{
+	border-image: url(:/demand/Images/smile_hover.png);
+}
+
+#EmojiLabel[state='press']
+{
+	border-image: url(:/demand/Images/smile_press.png);
+}
+
+/* 文件工具 */
+#FileLabel[state='normal']
+{
+	border-image: url(:/demand/Images/filedir.png);
+}
+
+#FileLabel[state='hover']
+{
+	border-image: url(:/demand/Images/filedir_hover.png);
+}
+
+#FileLabel[state='press']
+{
+	border-image: url(:/demand/Images/filedir_press.png);
+}
+
+#demandDataList
+{
+	background: black;
+}
+
+#ToolWnd
+{
+	background: #ffffff;
+	border-bottom: 0.5px solid #ececec; /* 设置下边框颜色和宽度 */
+}
+
+/* 搜索列表(等同于用户列表) */
+#searchList
+{
+	background-color: rgb(247,247,248);
+	border: none;
+}
+
+#searchList::item:selected
+{
+	background-color: #d3d7d4;
+	border: none;
+}
+
+#searchList::item:hover
+{
+	background-color: rgb(206,207,208);
+	border: none;
+	outline: none;
+}
+
+#searchList::focus
+{
+	border: none;
+	outline: none;
+}
+
+#invalidItem
+{
+	background-color: #eaeaea;
+	border: none;
+}
+/* end */
+
+
+/* 搜索框，与搜索列表无关 */
+#SearchWnd
+{
+	background-color:rgb(247,247,247);
+}
+
+/* 搜索框输入弹出的展示窗口 */
+#AddTip
+{
+	border-image: url(:/demand/Images/addtip.png);
+}
+
+#RightTip
+{
+	border-image: url(:/demand/Images/right_tip.png);
+}
+
+/* 搜索输入框 */
+#SearchEdit
+{
+	border: 2px solid #f1f1f1;
+}
+
+/* 聊天背景窗口 */
+#contentWidget
+{
+	background: #f0f0f0;
+}
+
+/* 聊天滚动窗口 */
+#scrollArea
+{
+	border: none;
+}
+
+
+/* 侧边栏 */
+/* 聊天 */
+#SidedemandWidget[state='normal']
+{
+	border-image: url(:/demand/Images/demand_icon.png);
+}
+
+#SidedemandWidget[state='hover']
+{
+	border-image: url(:/demand/Images/demand_icon_hover.png);
+}
+
+#SidedemandWidget[state='press']
+{
+	border-image: url(:/demand/Images/demand_icon_press.png);
+}
+
+#SidedemandWidget[state='selected_normal']
+{
+	border-image: url(:/demand/Images/demand_icon_press.png);
+}
+
+#SidedemandWidget[state='selected_hover']
+{
+	border-image: url(:/demand/Images/demand_icon_press.png);
+}
+
+#SidedemandWidget[state='selected_press']
+{
+	border-image: url(:/demand/Images/demand_icon_press.png);
+}
+
+/* 联系人 */
+#SideContactWidget[state='normal']
+{
+	border-image: url(:/demand/Images/contact_list.png);
+}
+
+#SideContactWidget[state='hover']
+{
+	border-image: url(:/demand/Images/contact_list_hover.png);
+}
+
+#SideContactWidget[state='press']
+{
+	border-image: url(:/demand/Images/contact_list_press.png);
+}
+
+#SideContactWidget[state='selected_normal']
+{
+	border-image: url(:/demand/Images/contact_list_press.png);
+}
+
+#SideContactWidget[state='selected_hover']
+{
+	border-image: url(:/demand/Images/contact_list_press.png);
+}
+
+#SideContactWidget[state='selected_press']
+{
+	border-image: url(:/demand/Images/contact_list_press.png);
+}
+
+/* 查找用户成功的界面 */
+#FindSuccedWndClass
+{
+	background-color: #ffffff;
+}
+
+/* 该界面的名称标签 */
+#NameLabel
+{
+	font-size: 14px;
+	font-family: "Microsoft YaHei";
+}
+
+/* 该界面的添加按钮 */
+#AddFriendBtn[state='normal']
+{
+	background: #07c160;
+	color: #ffffff;
+	font-size: 14px;
+	font-family: "Microsoft YaHei";
+	border-radius: 20px;								/* 圆角 */
+}
+
+#AddFriendBtn[state='hover']
+{
+	background: #3bbb4b;
+	color: #ffffff;
+	font-size: 14px;
+	font-family: "Microsoft YaHei";
+	border-radius: 20px;								/* 圆角 */
+}
+
+#AddFriendBtn[state='press']
+{
+	background: #07c160;
+	color: #ffffff;
+	font-size: 14px;
+	font-family: "Microsoft YaHei";
+	border-radius: 20px;								/* 圆角 */
+}
+
+#closeLabel[state='normal'] 
+{
+    border-image: url(:/demand/Images/tipclose.png);
+}
+
+#closeLabel[state='hover'] 
+{
+    border-image: url(:/demand/Images/tipclose.png);
+}
+
+#closeLabel[state='press'] 
+{
+    border-image: url(:/demand/Images/tipclose.png);
+}
+
+#closeLabel[state='select_normal'] 
+{
+    border-image: url(:/demand/Images/tipclose.png);
+}
+
+#closeLabel[state='select_hover'] 
+{
+    border-image: url(:/demand/Images/tipclose.png);
+}
+
+#closeLabel[state='select_press'] 
+{
+    border-image: url(:/demand/Images/tipclose.png);
+}
+
+#TipLabel
+{
+	padding-left: 2px;
+	color:rgb(153,153,153);
+	font-size: 14px;
+	font-family: "Microsoft YaHei";
+}
+
+/* 添加好友列表 */
+#ApplyFriend{
+    border: 2px solid #f1f1f1;
+    font-size: 14px;
+    background: #f7f7f8;
+}
+
+/* 滚动区域 */ 
+#scrollArea
+{
+	background: #f7f7f8;
+	border: none;
+}
+
+#scrollcontent
+{
+    background: #f7f7f8;
+}
+
+#scrollcontent #applyLabel
+{
+    font-family: "Microsoft YaHei";
+    font-size: 16px;
+    font-weight: normal;
+}
+
+/* 滚动区域的嵌套窗口 */
+#applyWnd QLabel
+{
+    color:rgb(140,140,140);
+    font-size: 14px;
+    font-family: "Microsoft YaHei";
+    height: 25px;
+}
+
+#applyWnd #nameEdit, #applyWnd #remarkEdit
+{
+    border: 1px solid #f7f7f8;
+    font-size: 14px;
+    font-family: "Microsoft YaHei";
+}
+
+/* 备注窗口 */
+#gridWidget
+{
+	background: #fdfdfd;
+}
+
+/* 标签窗口 */
+#inputTipWnd1 
+{
+    background: #d3eaf8;
+}
+
+/* 标签 */
+#inputTipWnd #tipLabel
+{
+	color:green;
+}
+
+/* 申请好友界面 */
+#ApplyFriendWnd QLabel
+{
+    color:rgb(140,140,140);
+    font-size: 14px;
+    font-family: "Microsoft YaHei";
+    height: 25px;
+}
+
+#ApplyFriendWnd #nameEdit, #ApplyFriendWnd #remarkEdit
+{
+    border: 1px solid #f7f7f8;
+    font-size: 14px;
+    font-family: "Microsoft YaHei";
+}
+
+#ApplyFriendWnd #FriendLabel 
+{
+    background: #daf6e7;
+    color: #48bf56;
+    border-radius: 10px;
+}
+
+#ApplyFriendWnd #labelEdit 
+{
+    border: none;
+    font-size: 14px;
+    font-family: "Microsoft YaHei";
+}
+
+#ApplyFriendWnd #moreLabel
+{
+    border-image: url(:/demand/Images/arowdown.png);
+}
+
+#ApplyFriendWnd #tipslb[state='normal'] 
+{
+    padding: 2px;
+    background: #e1e1e1;
+    color: #1e1e1e;
+    border-radius: 10px;
+}
+
+#ApplyFriendWnd #tipslb[state='hover'] 
+{
+    padding: 2px;
+    background: #e1e1e1;
+    color: #1e1e1e;
+    border-radius: 10px;
+}
+
+#ApplyFriendWnd #tipslb[state='press'] 
+{
+    padding: 2px;
+    background: #e1e1e1;
+    color: #48bf56;
+    border-radius: 10px;
+}
+
+#ApplyFriendWnd #tipslb[state='selected_normal'] 
+{
+    padding: 2px;
+    background: #e1e1e1;
+    color: #48bf56;
+    border-radius: 10px;
+}
+
+#ApplyFriendWnd #tipslb[state='selected_hover'] 
+{
+    padding: 2px;
+    background: #e1e1e1;
+    color: #48bf56;
+    border-radius: 10px;
+}
+
+#ApplyFriendWnd #tipslb[state='selected_press'] 
+{
+    padding: 2px;
+    background: #e1e1e1;
+    color: #1e1e1e;
+    border-radius: 10px;
+}
+/* end */
+
+/* 授权好友界面 */
+#AuthenFriend 
+{
+    border: 2px solid #f1f1f1;
+    font-size: 14px;
+    background: #f7f7f8;
+}
+
+#AuthenFriend QLabel
+{
+    color:rgb(140,140,140);
+    font-size: 14px;
+    font-family: "Microsoft YaHei";
+    height: 25px;
+}
+
+#AuthenFriend #remarkEdit
+{
+    border: 1px solid #f7f7f8;
+    font-size: 14px;
+    font-family: "Microsoft YaHei";
+}
+
+#AuthenFriend #FriendLabel 
+{
+    background: #daf6e7;
+    color: #48bf56;
+    border-radius: 10px;
+}
+
+#AuthenFriend #labelEdit 
+{
+    border: none;
+    font-size: 14px;
+    font-family: "Microsoft YaHei";
+}
+
+#AuthenFriend #moreLabel
+{
+    border-image: url(:/demand/Images/arowdown.png);
+}
+
+#AuthenFriend #tipslb[state='normal'] 
+{
+    padding: 2px;
+    background: #e1e1e1;
+    color: #1e1e1e;
+    border-radius: 10px;
+}
+
+#AuthenFriend #tipslb[state='hover'] 
+{
+    padding: 2px;
+    background: #e1e1e1;
+    color: #1e1e1e;
+    border-radius: 10px;
+}
+
+#AuthenFriend #tipslb[state='press'] 
+{
+    padding: 2px;
+    background: #e1e1e1;
+    color: #48bf56;
+    border-radius: 10px;
+}
+
+#AuthenFriend #tipslb[state='selected_normal'] 
+{
+    padding: 2px;
+    background: #e1e1e1;
+    color: #48bf56;
+    border-radius: 10px;
+}
+
+#AuthenFriend #tipslb[state='selected_hover'] 
+{
+    padding: 2px;
+    background: #e1e1e1;
+    color: #48bf56;
+    border-radius: 10px;
+}
+
+#AuthenFriend #tipslb[state='selected_press'] 
+{
+    padding: 2px;
+    background: #e1e1e1;
+    color: #1e1e1e;
+    border-radius: 10px;
+}
+/* end */
+
+#ApplySureWnd #EnterBtn[state='normal']  
+{
+    background: #f0f0f0;
+    color: #2cb46e;
+    font-size: 16px;																				/* 设置字体大小 */
+    font-family: "Microsoft YaHei";																	/* 设置字体 */
+    border-radius: 20px;																			/* 设置圆角 */
+}
+
+#ApplySureWnd #EnterBtn[state='hover'] 
+{
+    background: #d2d2d2;
+    color: #2cb46e;
+    font-size: 16px;																				/* 设置字体大小 */
+    font-family: "Microsoft YaHei";																	/* 设置字体 */
+    border-radius: 20px;																			/* 设置圆角 */
+}
+
+#ApplySureWnd #EnterBtn[state='press'] 
+{
+    background: #c6c6c6;
+    color: #2cb46e;
+    font-size: 16px;																				/* 设置字体大小 */
+    font-family: "Microsoft YaHei";																	/* 设置字体 */
+    border-radius: 20px;																			/* 设置圆角 */
+}
+
+#ApplySureWnd #CancelBtn[state='normal']  
+{
+    background: #f0f0f0;
+    color: #2e2f30;
+    font-size: 16px;																				/* 设置字体大小 */
+    font-family: "Microsoft YaHei";																	/* 设置字体 */
+    border-radius: 20px;																			/* 设置圆角 */
+}
+
+#ApplySureWnd #CancelBtn[state='hover'] 
+{
+    background: #d2d2d2;
+    color: #2e2f30;
+    font-size: 16px;																				/* 设置字体大小 */
+    font-family: "Microsoft YaHei";																	/* 设置字体 */
+    border-radius: 20px;																			/* 设置圆角 */
+}
+
+#ApplySureWnd #CancelBtn[state='press'] 
+{
+    background: #c6c6c6;
+    color: #2e2f30;
+    font-size: 16px;																				/* 设置字体大小 */
+    font-family: "Microsoft YaHei";																	/* 设置字体 */
+    border-radius: 20px;																			/* 设置圆角 */
+}
+
+/* 聊天用户项 */
+#redPoint 
+{
+    border-image: url(:/demand/Images/red_point.png);
+}
+
+/* 联系人窗口项 */
+#GroupTipItem 
+{
+    background-color: #eaeaea;
+    border: none;
+}
+
+#GroupTipItem #newFriendLabel
+{
+    color: #2e2f30;
+    font-size: 12px; /* 设置字体大小 */
+    font-family: "Microsoft YaHei"; /* 设置字体 */
+    border: none;
+}
+
+/* 新朋友 - 项 */
+#newFriendItem 
+{
+    border-bottom: 1px solid #eaeaea;
+}
+
+/* 联系人列表 */
+#contactUserList 
+{
+    background-color: rgb(247,247,248);
+    border: none;
+}
+
+#contactUserList::item:selected 
+{
+    background-color: #d3d7d4;
+    border: none;
+    outline: none;
+}
+
+#contactUserList::item:hover 
+{
+    background-color: rgb(206,207,208);
+    border: none;
+    outline: none;
+}
+
+#contactUserList::focus 
+{
+    border: none;
+    outline: none;
+}
+
+/* 联系人列表项 */
+#contactUserItem #iconLabel
+{
+	background-color: rgb(247,247,248);
+}
+
+/* 好友申请界面 */
+ApplyFriendPage #friendApplyLabel
+{
+	color: rgb(0,0,0);
+	font-size: 14px;
+	font-weight: normal;
+	font-family: "Microsoft YaHei";
+}
+
+/* 好友申请列表项 */
+ApplyFriendItem
+{
+	background-color: #f1f2f3;
+	border-bottom: 2px solid #dbd9d9;
+	font-family: "Microsoft YaHei";												/*	设置字体		*/
+}
+
+ApplyFriendItem #userNameLabel, ApplyFriendItem #alreadyAddLabel
+{
+	color: rgb(0,0,0);
+	font-size: 14px;
+	font-weight: normal;
+	font-family: "Microsoft YaHei";
+}
+
+ApplyFriendItem #userdemandLabel
+{
+    color: #a2a2a2;
+    font-size: 14px;															/*	设置字体大小	*/
+    font-family: "Microsoft YaHei";												/*	设置字体		*/
+}
+
+ApplyFriendItem #addBtn[state='normal'] {
+    background-color: #d3d7d4;
+    color: #2cb46e;
+    font-size: 16px;															/*	设置字体大小	*/
+    font-family: "Microsoft YaHei";												/*	设置字体		*/
+    border-radius: 20px;														/*	设置圆角		*/
+}
+
+ApplyFriendItem #addBtn[state='hover'] {
+    background-color: #D3D3D3;
+    color: #2cb46e;
+    font-size: 16px;															/*	设置字体大小	*/
+    font-family: "Microsoft YaHei";												/*	设置字体		*/
+    border-radius: 20px;														/*	设置圆角		*/
+}
+
+ApplyFriendItem #addBtn[state='press'] {
+    background-color: #BEBEBE;
+    color: #2cb46e;
+    font-size: 16px;															/*	设置字体大小	*/
+    font-family: "Microsoft YaHei";												/*	设置字体		*/
+    border-radius: 20px;														/*	设置圆角		*/
+}

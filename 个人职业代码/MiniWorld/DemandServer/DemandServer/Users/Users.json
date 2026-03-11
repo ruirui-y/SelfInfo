@@ -1,0 +1,44 @@
+{
+    "users": [
+        {
+            "games": [
+                {
+                    "max_players": 4,
+                    "min_players": 1,
+                    "name": "MiNiWorld"
+                },
+                {
+                    "max_players": 4,
+                    "min_players": 1,
+                    "name": "PVP"
+                }
+            ],
+            "max_vr_devices": 4,
+            "password": "123456",
+            "username": "player1",
+            "vr_devices": [
+                "PA9410MGK3190229G"
+            ]
+        },
+        {
+            "games": [
+                {
+                    "max_players": 4,
+                    "min_players": 1,
+                    "name": "MiNiWorld"
+                },
+                {
+                    "max_players": 4,
+                    "min_players": 1,
+                    "name": "PVP"
+                }
+            ],
+            "max_vr_devices": 4,
+            "password": "123456",
+            "username": "player2",
+            "vr_devices": [
+                "PA9410MGK3180067G"
+            ]
+        }
+    ]
+}

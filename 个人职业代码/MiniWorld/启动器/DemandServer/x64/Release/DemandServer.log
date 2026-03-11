@@ -1,0 +1,14 @@
+﻿   Qt/MSBuild: 3.4.1.0
+   Qt: 5.14.2
+  moc TCPMgr.h
+  DemandServer.cpp
+  TCPMgr.cpp
+  mainWindow.cpp
+  moc_DemandServer.cpp
+  moc_TCPMgr.cpp
+  正在生成代码
+  297 of 1615 functions (18.4%) were compiled, the rest were copied from previous compilation.
+    78 functions were new in current compilation
+    151 functions had inline decision re-evaluated but remain unchanged
+  已完成代码的生成
+  DemandServer.vcxproj -> C:\Users\Mars\QTProject\Station\MiniWorld\DemandServer\x64\Release\DemandServer.exe
